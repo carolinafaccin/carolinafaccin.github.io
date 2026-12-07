@@ -28,6 +28,8 @@ What role do small cities play in the regional urban network, and what are their
 
 Small cities are the majority of urban centers in Rio Grande do Sul, but urban research and planning tools are designed for large cities. Many small municipalities were created by successive emancipations and have little technical capacity. As part of the **Mikripoli** research network, I worked on describing them with data rather than assumptions.
 
+{{< fig src="/img/projects/mikripoli/photo_rio_pardo.webp" alt="A dirt street and grass field in front of two single-story houses, with the low-rise town of Rio Pardo spread over gentle hills behind them" caption="Rio Pardo, one of the three case-study towns, in 2012." credit="Photo: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Pardo_-_vista_panorâmica_partindo_do_cemitério.jpg)" >}}
+
 ## Approach
 
 The work moved between three scales: the regional network over time, a typology of small cities, and the urban form of individual towns.

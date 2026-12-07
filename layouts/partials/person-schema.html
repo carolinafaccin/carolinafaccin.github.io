@@ -2,6 +2,7 @@
 {{- $a := site.Params.author -}}
 {{- $same := slice -}}
 {{- range $a.links }}{{ range $k, $v := . }}{{ if ne $k "email" }}{{ $same = $same | append $v }}{{ end }}{{ end }}{{ end -}}
+{{- with $a.lattes }}{{ $same = $same | append . }}{{ end -}}
 {{- $p := dict
   "@context" "https://schema.org"
   "@type" "Person"

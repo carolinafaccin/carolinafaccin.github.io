@@ -26,6 +26,8 @@ Qual o papel das cidades médias na organização de suas regiões, e como elas 
 
 Fora das regiões metropolitanas, algumas cidades médias concentram escritórios regionais de órgãos estaduais, universidades, hospitais e filiais de empresas. Essas **funções de gestão** definem onde os serviços são prestados e para onde vão os investimentos, mas raramente são medidas de forma explícita no planejamento regional.
 
+{{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/photo_santa_maria.webp" alt="Santa Maria vista de longe: casas e prédios de apartamentos subindo em direção a uma longa serra coberta de mata, com telhados de galpões em primeiro plano" caption="Santa Maria, polo regional do centro do Rio Grande do Sul, em 2008." credit="Foto: Clube Trekking Santa Maria, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_de_Santa_Maria_(RS).jpg)" >}}
+
 ## Abordagem
 
 Cada estudo de caso caracterizou uma Região Funcional de Planejamento e sua cidade média, combinando dados secundários com trabalho de campo e entrevistas semiestruturadas com atores e instituições locais e regionais.

@@ -32,6 +32,8 @@ Como medir a fragmentação socioespacial ao longo de cinco décadas e relacion�
 
 A segregação costuma ser estudada nas grandes metrópoles. As cidades médias, que crescem rapidamente no Brasil, muitas vezes reproduzem os mesmos padrões com menos atenção. Santa Cruz do Sul, polo da indústria do tabaco com cerca de 130 mil habitantes, permitia acompanhar como uma cidade se dividiu, do boom agroindustrial até hoje.
 
+{{< fig src="/img/projects/urb-frag/photo_santa_cruz.webp" alt="Vista do alto sobre Santa Cruz do Sul: casas e árvores em primeiro plano, prédios concentrados em direção ao centro, as torres da catedral ao fundo e morros com mata no horizonte" caption="Santa Cruz do Sul em 2023." credit="Foto: Saturnalia0, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Santa_Cruz_do_Sul_panorama_2023_recorte.jpg)" >}}
+
 ## Abordagem
 
 A pesquisa combinou uma leitura histórica da cidade com um modelo espacial quantitativo. Identifiquei três fases do desenvolvimento urbano, construí um banco de indicadores e os sintetizei em um único índice de fragmentação.

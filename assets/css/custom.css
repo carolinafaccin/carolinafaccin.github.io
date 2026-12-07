@@ -248,5 +248,7 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.45;
   color: rgb(var(--color-neutral-500));
 }
+.cf-fig__credit { display: block; margin-top: 0.15rem; font-size: 0.6875rem; }
+.cf-fig__credit a { color: inherit; }
 .dark .cf-fig img { border-color: rgb(var(--color-neutral-600)); }
 .dark .cf-fig figcaption { color: rgb(var(--color-neutral-300)); }

@@ -27,6 +27,8 @@ Para quem se constrói moradia em Porto Alegre, se a cidade continua ganhando do
 
 Desde 2020 as incorporadoras de Porto Alegre lançam studios e apartamentos compactos anunciados como investimento: unidades para alugar em plataformas de curta temporada, vendidas em frações ou administradas por proptechs. Ao mesmo tempo, o Censo 2022 encontrou uma cidade com menos moradores do que em 2010 e quase um domicílio em cada cinco vazio. Relacionar as duas coisas exige juntar dados que estão espalhados entre o sindicato da construção, os sites das incorporadoras e o Censo, e que raramente usam a mesma geografia.
 
+{{< fig src="/img/projects/financialization-br/photo_bom_fim.webp" alt="Vista de cobertura ao pôr do sol sobre fileiras densas de prédios de apartamentos de média e grande altura no centro de Porto Alegre, iluminados por luz quente sob céu azul com nuvens" caption="Prédios de apartamentos no Bom Fim, região central de Porto Alegre, em 2011." credit="Foto: Pedro Belleza, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bom_Fim_(5603764349).jpg)" >}}
+
 ## Abordagem
 
 O artigo de [Almeida, Faccin e Campos (2025)](http://dx.doi.org/10.1590/2236-9996.2025-6469490-pt) combinou essas fontes com uma leitura qualitativa das estratégias das incorporadoras. Depois, refiz as figuras do artigo em um pipeline em Python que lê os dados originais, liga cada contagem aos bairros da lei de 2016 e confere cada número do texto com a sua fonte.

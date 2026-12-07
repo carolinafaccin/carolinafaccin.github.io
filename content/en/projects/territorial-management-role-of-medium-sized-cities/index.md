@@ -26,6 +26,8 @@ What role do medium-sized cities play in organizing their regions, and how do th
 
 Outside metropolitan areas, a few medium-sized cities host the regional offices of state agencies, universities, hospitals and company branches. These **management functions** decide where services are delivered and where investment flows, but they are rarely measured explicitly in regional planning.
 
+{{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/photo_santa_maria.webp" alt="Santa Maria seen from a distance: houses and apartment towers climbing toward a long forested ridge, with warehouse roofs in the foreground" caption="Santa Maria, a regional hub in central Rio Grande do Sul, in 2008." credit="Photo: Clube Trekking Santa Maria, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_de_Santa_Maria_(RS).jpg)" >}}
+
 ## Approach
 
 Each case study characterized a state planning region and its medium-sized city, combining secondary data with fieldwork and semi-structured interviews with local and regional actors and institutions.

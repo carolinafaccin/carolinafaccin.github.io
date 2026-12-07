@@ -33,6 +33,8 @@ Where are Porto Alegre's gated communities, what do they look like, and what doe
 
 Gated communities have become a dominant housing product in Brazilian cities, but there was no consistent, city-wide map of them in Porto Alegre, let alone one that distinguished a high-rise tower complex from a cluster of townhouses or a social housing condominium. Without that, it is hard to discuss how housing markets and public programs shape the city.
 
+{{< fig src="/img/projects/housing-poa/photo_ipanema.webp" alt="A sidewalk running between a street with a bike lane and a long wall topped by a tall metal fence covered in creepers, with more walls and hedges on the other side of the street" caption="Walls, fences and hedges along Rua Déa Coufal, in Ipanema, in Porto Alegre's south zone, in 2023." credit="Photo: Fronteira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rua_Déa_Coufal,_Ipanema,_Porto_Alegre,_maio_de_2023_(3).jpg)" >}}
+
 ## Approach
 
 I built the dataset from scratch, georeferencing every gated community visible in satellite imagery and recording its built form and period of construction. Communities were then grouped into a typology and analyzed against neighborhood income.

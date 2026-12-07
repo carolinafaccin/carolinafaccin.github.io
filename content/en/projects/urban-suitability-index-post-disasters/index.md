@@ -29,6 +29,8 @@ The floods of September and November 2023 and May 2024 wiped out entire neighbor
 
 Families needed to be resettled, and municipalities needed answers fast: which land is safe, which is already served by infrastructure, and where should new housing, public facilities and services go first? The State Government commissioned a technical study to support those decisions while the municipal master plans were being revised.
 
+{{< fig src="/img/projects/urban-suitability-index-post-disasters/photo_mucum_housing.webp" alt="Aerial panorama of a new subdivision of identical small white houses on cleared red soil, on a slope between a winding road and forested hills" caption="New permanent housing for families affected by the 2023 floods in Muçum, Jardim Cidade Alta 2 subdivision, February 2026." credit="Photo: Mauricio Tonetto/Secom RS, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10.02.2026_–_Entrega_de_moradias_definitivas_em_Muçum_-_55087901147.jpg)" >}}
+
 ## Approach
 
 We combined the risk zoning produced for each municipality (flood, flash-flood drag zones and landslide susceptibility) with a **multicriteria suitability model**. Every 10 m cell of each municipality received a score from 1 to 100 indicating how suitable it is for new urban occupation.

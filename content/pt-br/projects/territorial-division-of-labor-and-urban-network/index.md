@@ -26,6 +26,8 @@ Como as decisões de localização de empresas multinacionais moldam a rede de c
 
 A Região dos Vales abriga duas das cadeias agroindustriais mais globalizadas do Brasil: o **tabaco**, no Vale do Rio Pardo, e a **avicultura**, no Vale do Taquari. Ambas são dominadas por empresas multinacionais, mas as duas sub-regiões desenvolveram redes urbanas muito diferentes. A pesquisa perguntou se a organização de cada cadeia produtiva explica essa diferença.
 
+{{< fig src="/img/projects/territorial-division-of-labor-and-urban-network/photo_tobacco_field.webp" alt="Uma pequena lavoura de fumo, de folhas largas verde-claras, numa encosta cercada de mata nativa, com um pinheiro jovem em primeiro plano" caption="Lavoura de fumo numa propriedade familiar em Barão do Triunfo, Rio Grande do Sul, em 2013." credit="Foto: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plantação_de_fumo_em_Barão_do_Triunfo.JPG)" >}}
+
 ## Abordagem
 
 Mapeei os estabelecimentos das duas cadeias e os relacionei a dados de emprego, exportações e sedes corporativas, produzindo mais de 30 mapas originais.

@@ -18,6 +18,7 @@ contentDir = "content/en"
   headline = "Geospatial Data Analyst"
   bio = "PhD in Urban and Regional Planning, turning spatial data into evidence for climate resilience and urban planning."
   location = "Porto Alegre, RS, Brazil"
+  lattes = "http://lattes.cnpq.br/8312927328129641" # not an icon link; added to sameAs in person-schema.html
   links = [
     { linkedin = "https://linkedin.com/in/carolinafaccin" },
     { researchgate = "https://www.researchgate.net/profile/Carolina-Faccin" },

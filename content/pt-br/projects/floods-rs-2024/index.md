@@ -30,6 +30,8 @@ Nas semanas seguintes às enchentes de 2024, como pesquisadores poderiam oferece
 
 Em maio de 2024, o Rio Grande do Sul enfrentou o pior desastre climático de sua história. Pequenas cidades dos vales do Rio Pardo e do Taquari, muitas com equipes técnicas reduzidas, precisavam tomar decisões emergenciais sem uma visão geral de quais bairros e edificações tinham sido alcançados pela água.
 
+{{< fig src="/img/projects/floods-rs-2024/photo_arroio_do_meio.webp" alt="Vista aérea de uma rua coberta de lama junto ao rio, com casas destruídas, telhados metálicos desabados e pilhas de entulho, e o rio no canto superior esquerdo" caption="O bairro Navegantes, em Arroio do Meio, às margens do Rio Taquari, um mês depois da enchente de maio de 2024." credit="Foto: Ricardo Stuckert/PR, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:06.06.2024_-_Visita_ao_bairro_de_Navegantes,_em_Arroio_do_Meio_(RS)_(53774452400).jpg)" >}}
+
 ## Abordagem
 
 Uma força-tarefa voluntária de pesquisadores se reuniu para produzir um relatório técnico em poucas semanas. Eu conduzi a análise geoespacial, cruzando a mancha de inundação observada com as edificações, e a equipe revisou os instrumentos de planejamento existentes nos municípios.

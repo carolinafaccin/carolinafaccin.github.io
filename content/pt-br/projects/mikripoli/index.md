@@ -28,6 +28,8 @@ Qual o papel das cidades pequenas na rede urbana regional, e quais são suas din
 
 As cidades pequenas são a maioria dos centros urbanos do Rio Grande do Sul, mas a pesquisa e os instrumentos de planejamento urbano são pensados para cidades grandes. Muitos pequenos municípios surgiram de sucessivas emancipações e têm pouca capacidade técnica. Como parte da rede de pesquisa **Mikripoli**, trabalhei para descrevê-las com dados, e não com suposições.
 
+{{< fig src="/img/projects/mikripoli/photo_rio_pardo.webp" alt="Uma rua de terra e um campo de grama diante de duas casas térreas, com a cidade de Rio Pardo, de construções baixas, espalhada sobre colinas suaves ao fundo" caption="Rio Pardo, uma das três cidades estudadas, em 2012." credit="Foto: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Pardo_-_vista_panorâmica_partindo_do_cemitério.jpg)" >}}
+
 ## Abordagem
 
 O trabalho transitou por três escalas: a rede regional ao longo do tempo, uma tipologia de cidades pequenas e a forma urbana de cidades específicas.

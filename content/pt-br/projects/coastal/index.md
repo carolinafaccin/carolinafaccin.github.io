@@ -29,6 +29,8 @@ Como a urbanização impulsionada pelo turismo está transformando o Litoral Nor
 
 O Litoral Norte é uma das regiões que mais crescem no estado. Turismo sazonal, segundas residências e migração permanente formaram uma faixa urbana quase contínua ao longo da costa. A pergunta não era só *quanto* as cidades cresceram, mas *sobre o quê*: dunas, restingas e banhados que protegem a costa e são difíceis de recuperar depois de ocupados.
 
+{{< fig src="/img/projects/coastal/photo_tramandai_river.webp" alt="Vista do alto de um prédio sobre o Rio Tramandaí em direção ao mar, com Imbé na margem esquerda e Tramandaí na direita, casas baixas nas duas margens e uma única torre de apartamentos perto da foz" caption="O Rio Tramandaí entre Imbé (à esquerda) e Tramandaí (à direita), verão de 2017." credit="Foto: Daniel Oliveira de Oliveira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_do_Rio_Tramandaí.jpg)" >}}
+
 ## Abordagem
 
 Processei 39 anos de mapas anuais de cobertura do solo para três municípios vizinhos, cada um com um papel diferente: Osório (polo regional), Tramandaí (principal centro turístico) e Imbé (crescimento sazonal). A mudança de cobertura foi combinada com a evolução populacional dos censos.

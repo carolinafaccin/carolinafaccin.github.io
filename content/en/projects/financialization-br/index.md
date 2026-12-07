@@ -27,6 +27,8 @@ Who is the housing being built in Porto Alegre for, if the city keeps adding dwe
 
 Since 2020 Porto Alegre's developers have launched studios and compact apartments marketed as investments: units to rent on short-stay platforms, sold in fractions or managed by proptechs. At the same time the 2022 Census found a city with fewer residents than in 2010 and almost one dwelling in five empty. Connecting the two requires putting together data that are scattered across the builders' association, developers' websites and the census, and that rarely use the same geography.
 
+{{< fig src="/img/projects/financialization-br/photo_bom_fim.webp" alt="Rooftop view at sunset over dense rows of mid- and high-rise apartment buildings in central Porto Alegre, lit in warm light under a blue sky with clouds" caption="Apartment buildings in Bom Fim, central Porto Alegre, in 2011." credit="Photo: Pedro Belleza, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bom_Fim_(5603764349).jpg)" >}}
+
 ## Approach
 
 The paper by [Almeida, Faccin & Campos (2025)](http://dx.doi.org/10.1590/2236-9996.2025-6469490-pt) combined these sources with a qualitative reading of the developers' strategies. I then rebuilt its figures as a Python pipeline that reads the original data, links every count to the neighborhoods of the 2016 municipal law and checks each number of the text against its source.

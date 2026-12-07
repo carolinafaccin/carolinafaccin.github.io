@@ -32,6 +32,8 @@ How can sociospatial fragmentation be measured over five decades, and linked to 
 
 Segregation is usually studied in large metropolises. Medium-sized cities, which are growing fast in Brazil, often reproduce the same patterns with less scrutiny. Santa Cruz do Sul, a tobacco-industry hub of about 130,000 people, offered a chance to trace how a city became divided, from its agro-industrial boom to today.
 
+{{< fig src="/img/projects/urb-frag/photo_santa_cruz.webp" alt="Elevated view over Santa Cruz do Sul: houses and trees in the foreground, apartment towers concentrated toward the center, the cathedral spires in the distance and wooded hills on the horizon" caption="Santa Cruz do Sul in 2023." credit="Photo: Saturnalia0, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Santa_Cruz_do_Sul_panorama_2023_recorte.jpg)" >}}
+
 ## Approach
 
 The research combined a historical reading of the city with a quantitative spatial model. I identified three phases of urban development, built a database of indicators and synthesized them into a single fragmentation index.

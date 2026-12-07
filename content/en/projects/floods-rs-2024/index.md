@@ -30,6 +30,8 @@ In the weeks after the 2024 floods, how could researchers provide small municipa
 
 In May 2024, Rio Grande do Sul faced the worst climate disaster in its history. Small cities in the Rio Pardo and Taquari valleys, many with limited technical staff, had to make emergency decisions without an overview of which neighborhoods and buildings had been reached by the water.
 
+{{< fig src="/img/projects/floods-rs-2024/photo_arroio_do_meio.webp" alt="Aerial view of a riverside street covered in mud, lined with destroyed houses, collapsed metal roofs and piles of debris, with the river on the upper left" caption="The Navegantes neighborhood in Arroio do Meio, by the Taquari River, a month after the May 2024 flood." credit="Photo: Ricardo Stuckert/PR, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:06.06.2024_-_Visita_ao_bairro_de_Navegantes,_em_Arroio_do_Meio_(RS)_(53774452400).jpg)" >}}
+
 ## Approach
 
 A volunteer task force of researchers came together to produce a technical report in a few weeks. I led the geospatial analysis, crossing the observed flood extent with building footprints, and the team reviewed the municipalities' existing planning instruments.

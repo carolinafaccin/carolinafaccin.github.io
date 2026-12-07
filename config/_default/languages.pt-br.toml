@@ -18,6 +18,7 @@ contentDir = "content/pt-br"
   headline = "Analista de Dados Geoespaciais"
   bio = "Doutora em Planejamento Urbano e Regional, transformo dados espaciais em evidências para resiliência climática e planejamento urbano."
   location = "Porto Alegre, RS, Brasil"
+  lattes = "http://lattes.cnpq.br/8312927328129641" # not an icon link; added to sameAs in person-schema.html
   links = [
     { linkedin = "https://linkedin.com/in/carolinafaccin" },
     { researchgate = "https://www.researchgate.net/profile/Carolina-Faccin" },

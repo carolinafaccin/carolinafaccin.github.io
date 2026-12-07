@@ -26,6 +26,8 @@ How do the location decisions of multinational companies shape the network of ci
 
 The Vales Region is home to two of Brazil's most globalized agro-industrial chains: **tobacco** in the Rio Pardo Valley and **poultry** in the Taquari Valley. Both are dominated by multinational companies, yet the two sub-regions developed very different urban networks. The research asked whether the organization of each production chain explains that difference.
 
+{{< fig src="/img/projects/territorial-division-of-labor-and-urban-network/photo_tobacco_field.webp" alt="A small tobacco field of broad light-green leaves on a hillside, surrounded by native forest, with a young pine tree in the foreground" caption="A tobacco field on a family farm in Barão do Triunfo, Rio Grande do Sul, in 2013." credit="Photo: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plantação_de_fumo_em_Barão_do_Triunfo.JPG)" >}}
+
 ## Approach
 
 I mapped every establishment of the two chains and connected them to employment, export and corporate headquarters data, producing more than 30 original maps.

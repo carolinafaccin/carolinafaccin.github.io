@@ -30,7 +30,7 @@ lastmod: 2026-10-02
 - **Faccin, C. R.** *et al.* (2022). [One year of pandemic: Covid-19 evolution and territorial dispersion in the Porto Alegre Metropolitan Region](https://www.scielo.br/j/urbe/a/LSrfgjKMGvr9qds4KYLjFYy/). *urbe. Revista Brasileira de Gestão Urbana*. (PT)
 - **Faccin, C. R.** (2020). [Territorial division of labor and urban network: the tobacco and chicken meat production chains in the Vales region, RS](https://lume.ufrgs.br/handle/10183/218462). Master's dissertation, UFRGS. (PT)
 
-More than thirty peer-reviewed articles and book chapters on urban planning, regional development, climate change and geospatial analysis. [See all on ResearchGate →](https://www.researchgate.net/profile/Carolina-Faccin)
+More than thirty peer-reviewed articles and book chapters on urban planning, regional development, climate change and geospatial analysis. See all on [ResearchGate](https://www.researchgate.net/profile/Carolina-Faccin) or in my [Lattes CV](http://lattes.cnpq.br/8312927328129641) (Brazil's national research CV, in Portuguese).
 
 ## Education
 

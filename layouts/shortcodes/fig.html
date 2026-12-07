@@ -1,5 +1,9 @@
-{{/* Standard project figure: image + caption. Click to zoom (theme medium-zoom). */}}
+{{/* Standard project figure: image + caption. Click to zoom (theme medium-zoom).
+     credit (optional, markdown): author and license of a third-party photo, shown under the caption. */}}
 <figure class="cf-fig">
   <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async">
-  {{ with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+  {{ if or (.Get "caption") (.Get "credit") }}<figcaption>
+    {{- with .Get "caption" }}{{ . | markdownify }}{{ end -}}
+    {{- with .Get "credit" }} <span class="cf-fig__credit">{{ . | markdownify }}</span>{{ end -}}
+  </figcaption>{{ end }}
 </figure>

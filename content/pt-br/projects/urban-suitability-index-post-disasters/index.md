@@ -29,6 +29,8 @@ As enchentes de setembro e novembro de 2023 e de maio de 2024 arrasaram bairros 
 
 Famílias precisavam ser reassentadas, e os municípios precisavam de respostas rápidas: quais áreas são seguras, quais já têm infraestrutura e onde priorizar novas moradias, equipamentos públicos e serviços? O Governo do Estado contratou um estudo técnico para apoiar essas decisões enquanto os planos diretores eram revisados.
 
+{{< fig src="/img/projects/urban-suitability-index-post-disasters/photo_mucum_housing.webp" alt="Panorama aéreo de um novo loteamento de pequenas casas brancas iguais sobre terra vermelha recém-aberta, numa encosta entre uma estrada sinuosa e morros cobertos de mata" caption="Moradias definitivas para famílias atingidas pelas enchentes de 2023 em Muçum, no Loteamento Jardim Cidade Alta 2, em fevereiro de 2026." credit="Foto: Mauricio Tonetto/Secom RS, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10.02.2026_–_Entrega_de_moradias_definitivas_em_Muçum_-_55087901147.jpg)" >}}
+
 ## Abordagem
 
 Combinamos o zoneamento de risco de cada município (inundação, zonas de arraste e suscetibilidade a movimentos de massa) com um **modelo multicritério de aptidão**. Cada célula de 10 m do território recebeu uma nota de 1 a 100 indicando o quanto é adequada para nova ocupação urbana.

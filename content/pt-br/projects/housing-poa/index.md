@@ -33,6 +33,8 @@ Onde estão os condomínios fechados de Porto Alegre, como eles são e o que sua
 
 Os condomínios fechados se tornaram um produto imobiliário dominante nas cidades brasileiras, mas não havia um mapeamento consistente de toda Porto Alegre, muito menos um que distinguisse um conjunto de torres de um grupo de sobrados ou de um condomínio de habitação social. Sem isso, é difícil discutir como o mercado e as políticas públicas moldam a cidade.
 
+{{< fig src="/img/projects/housing-poa/photo_ipanema.webp" alt="Uma calçada entre uma rua com ciclofaixa e um longo muro com grade alta coberta de trepadeiras, com mais muros e cercas vivas do outro lado da rua" caption="Muros, grades e cercas vivas na Rua Déa Coufal, em Ipanema, na zona sul de Porto Alegre, em 2023." credit="Foto: Fronteira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rua_Déa_Coufal,_Ipanema,_Porto_Alegre,_maio_de_2023_(3).jpg)" >}}
+
 ## Abordagem
 
 Construí a base do zero, georreferenciando cada condomínio fechado visível nas imagens de satélite e registrando sua forma construída e período de construção. Os condomínios foram então agrupados em uma tipologia e analisados em relação à renda dos bairros.
