@@ -1,3 +1,7 @@
+/* Componentes do site e dos outros sites da marca (prefixo cf-).
+   FONTE: site/components.css do repositório da marca. No site ele é copiado para assets/css/custom.css (npm run sync); o build o junta em ui/lina-ui.css para sites sem o tema Blowfish.
+   Usa as variáveis do esquema (rgb(var(--color-neutral-100)) ...), que vêm de site/carolina.css ou de ui/lina-ui.css. */
+
 /* Typography — brand font is Source Code Pro (juji identity, 2025) */
 body {
   font-family: 'Source Code Pro', ui-monospace, monospace;
