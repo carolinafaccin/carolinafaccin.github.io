@@ -27,3 +27,6 @@ venv/
 scripts/covers/*.json
 
 scripts/config.local.json
+
+# Instruções pessoais do Claude Code (fora do git)
+CLAUDE.local.md

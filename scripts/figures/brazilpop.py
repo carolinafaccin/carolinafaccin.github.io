@@ -3,11 +3,11 @@ with zooms on São Paulo and Porto Alegre. The national map averages 3x3 cells, 
 show people per km². Text is limited to numbers and place names, so the
 same figure serves both languages (the caption on the page says what it is).
 
-Reads the GeoTIFF from the brazilpop outputs_dir on Google Drive (see ~/Repositories/brazilpop,
+Reads the GeoTIFF from the brazilpop outputs_dir on Google Drive (see ~/Repositories/private/brazilpop,
 config/config.local.json) and writes static/img/datasets/brazilpop/population_2010.webp.
 
 Usage: python scripts/figures/brazilpop.py   (needs rasterio, matplotlib and Pillow,
-e.g. ~/Repositories/brazilpop/venv/bin/python)
+e.g. ~/Repositories/private/brazilpop/venv/bin/python)
 """
 import io
 import json
