@@ -15,6 +15,8 @@ tools: ["Python", "GeoPandas", "QGIS", "Census data"]
 links:
   - title: "Paper (2025)"
     url: "http://dx.doi.org/10.1590/2236-9996.2025-6469490-pt"
+  - title: "Code on GitHub"
+    url: "https://github.com/carolinafaccin/financialization-br"
 ---
 
 {{< lead >}}

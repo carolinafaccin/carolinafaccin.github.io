@@ -15,6 +15,8 @@ tools: ["Python", "GeoPandas", "QGIS", "Dados censitários"]
 links:
   - title: "Artigo (2025)"
     url: "http://dx.doi.org/10.1590/2236-9996.2025-6469490-pt"
+  - title: "Código no GitHub"
+    url: "https://github.com/carolinafaccin/financialization-br"
 ---
 
 {{< lead >}}
