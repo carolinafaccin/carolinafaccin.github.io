@@ -54,7 +54,7 @@ Subsídios para um planejamento adaptado às cidades pequenas
 - **As cidades pequenas formam a maior parte da rede regional**, oferecendo serviços básicos localmente, enquanto Santa Cruz do Sul e Lajeado ganharam centralidade pela gestão pública e por serviços especializados, sustentados pela agroindústria do tabaco e de aves e suínos.
 - Uma **tipologia de cidades pequenas** baseada em como participam da divisão regional do trabalho.
 - Uma morfologia comparada de **Sobradinho** (compacta), **Rio Pardo** (crescimento disperso, economia agrícola) e **Encantado** (expansão fragmentada, economia diversificada), com clara desigualdade centro–periferia nas três.
-- Em 2024–2025, a mesma equipe analisou os [impactos das enchentes nas cidades pequenas](../floods-rs-2024/).
+- Em 2024–2025, a mesma equipe analisou os [impactos das enchentes nas cidades pequenas](../floods-br/).
 
 ## Por que importa
 

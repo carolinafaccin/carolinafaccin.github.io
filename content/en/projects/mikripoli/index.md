@@ -54,7 +54,7 @@ Inputs for planning adapted to small cities
 - **Small cities form most of the regional network**, providing basic services locally, while Santa Cruz do Sul and Lajeado gained centrality through public management and specialized services, supported by tobacco and poultry/pork agro-industry.
 - A **typology of small cities** based on how they take part in the regional division of labor.
 - A comparative morphology of **Sobradinho** (compact), **Rio Pardo** (dispersed growth, agricultural economy) and **Encantado** (fragmented expansion, diversified economy), with a clear center–periphery inequality in all three.
-- In 2024–2025, the same team analyzed the [impacts of the floods on small cities](../floods-rs-2024/).
+- In 2024–2025, the same team analyzed the [impacts of the floods on small cities](../floods-br/).
 
 ## Why it matters
 

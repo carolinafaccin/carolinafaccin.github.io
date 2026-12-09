@@ -23,7 +23,7 @@ SCHEMES={ # bg, line, accent
 }
 PROJ={
  'urban-suitability-index-post-disasters':('climate','river'),
- 'floods-rs-2024':('climate','river'),
+ 'floods-br':('climate','river'),
  'coastal':('form','coast'),
  'mikripoli':('form','river'),
  'housing-poa':('housing','arterial'),

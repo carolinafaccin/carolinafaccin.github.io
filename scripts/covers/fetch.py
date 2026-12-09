@@ -14,7 +14,7 @@ CITY='way["highway"~"^(motorway|trunk|primary|secondary|tertiary|unclassified|re
 REG='way["highway"~"^(motorway|trunk|primary|secondary)$"]{b};way["waterway"="river"]{b};way["natural"="coastline"]{b};way["railway"="rail"]{b};node["place"~"^(city|town)$"]{b};'
 SPECS={
  'urban-suitability-index-post-disasters':(-29.168,-51.880,0.02,CITY),
- 'floods-rs-2024':(-29.475,-51.955,0.10,CITY),
+ 'floods-br':(-29.475,-51.955,0.10,CITY),
  'coastal':(-29.982,-50.138,0.05,CITY),
  'mikripoli':(-29.238,-51.874,0.028,CITY),
  'housing-poa':(-30.085,-51.225,0.09,CITY),
