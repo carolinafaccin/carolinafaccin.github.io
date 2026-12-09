@@ -9,9 +9,9 @@ dataset:
   years: "Cartas publicadas até outubro de 2026"
   format: "GeoParquet, um arquivo por grupo de processos e UF; SIRGAS 2000"
   license: "CC BY 4.0"
-  access: "Dados com acesso restrito no Zenodo por enquanto. O código (coleta do catálogo, download, harmonização e conferência) é aberto."
+  access: "Dados abertos no Zenodo (CC BY 4.0). O código (coleta do catálogo, download, harmonização e conferência) também é aberto."
   doi: "10.5281/zenodo.23417168"
-  code: "https://github.com/carolinafaccin/cartas-suscetibilidade-sgb"
+  code: "https://github.com/carolinafaccin/sgb-susceptibility-br"
 ---
 
 As cartas municipais de suscetibilidade a movimentos gravitacionais de massa e inundação publicadas pelo Serviço Geológico do Brasil (SGB/CPRM), reunidas numa base única e harmonizada: 839 municípios de 27 UFs e 2,57 milhões de polígonos, com o código IBGE do município em todo polígono, classes normalizadas e geometria original. Cartas de suscetibilidade indicam a propensão do terreno a cada processo; não são mapas de risco.

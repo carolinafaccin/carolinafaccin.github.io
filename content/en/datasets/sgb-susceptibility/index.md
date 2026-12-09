@@ -9,9 +9,9 @@ dataset:
   years: "Maps published up to October 2026"
   format: "GeoParquet, one file per process group and state; SIRGAS 2000"
   license: "CC BY 4.0"
-  access: "Data restricted on Zenodo for now. The code (catalog collection, download, harmonization and checks) is open."
+  access: "Open data on Zenodo (CC BY 4.0). The code (catalog collection, download, harmonization and checks) is open too."
   doi: "10.5281/zenodo.23417168"
-  code: "https://github.com/carolinafaccin/cartas-suscetibilidade-sgb"
+  code: "https://github.com/carolinafaccin/sgb-susceptibility-br"
 ---
 
 The municipal susceptibility maps for landslides, mass flows and floods published by the Geological Survey of Brazil (SGB/CPRM), gathered into a single harmonized base: 839 municipalities in 27 states and 2.57 million polygons, with the IBGE municipality code on every polygon, normalized classes and the original geometry. Susceptibility maps show the terrain's propensity to each process; they are not risk maps.
