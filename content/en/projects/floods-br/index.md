@@ -64,21 +64,11 @@ The technical report was delivered directly to public managers through COREDE Va
 
 [Read the paper (EN/PT)](https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8020): Detoni, Faccin, Silveira, Rorato & Machado (2025), *Extreme weather events and their socio-spatial impacts on small cities in Rio Grande do Sul, Brazil*.
 
-I later rebuilt the analysis as an open, reproducible Python pipeline that reproduces the counts published in the paper, and then turned it into a general tool: [floods-br](https://github.com/carolinafaccin/floods-br) takes any flood extent in Brazil and returns, by census tract, neighborhood and municipality, the people, households, census addresses by kind (homes, schools, health facilities, shops) and buildings the water reached.
-
-Run on Porto Alegre with the same flood extent of 6 May 2024, it finds **139,349 people (10.4% of the city)** living at addresses the water reached, along with 244 health facilities and 194 schools. Farrapos, Humaitá and Navegantes were entirely inside the flood extent; Sarandi had the most people reached (26,991, half the neighborhood). In the valleys, the water reached the homes of 63,656 people, up to four in ten residents in Muçum and Cruzeiro do Sul.
+I later rebuilt the analysis as an open, reproducible Python pipeline that reproduces the counts published in the paper: [code on GitHub](https://github.com/carolinafaccin/floods-br).
 
 ## Figures
 
-Produced by the open pipeline above.
-
-{{< fig src="/img/projects/floods-br/porto_alegre_map.webp" alt="Map of Porto Alegre with the flood extent of 6 May 2024 in peach along the Guaíba shore and the islands, census addresses reached in orange concentrated in Humaitá, Sarandi, Menino Deus and the Arquipélago, and health facilities and schools reached marked" caption="Porto Alegre: census addresses, health facilities and schools inside the flood extent." >}}
-
-{{< fig src="/img/projects/floods-br/porto_alegre_reached.webp" alt="Two bar charts for Porto Alegre: people reached by neighborhood, led by Sarandi with 26,991 and Menino Deus with 19,166, and share of addresses reached by kind, from 24% of shops and offices to 11% of homes" caption="Porto Alegre: people reached by neighborhood and addresses reached by kind." >}}
-
-{{< fig src="/img/projects/floods-br/valleys_map.webp" alt="Map of the Rio Pardo and Taquari valleys with the flood extent along the rivers and census addresses reached in orange, densest around Lajeado, Estrela, Encantado and Muçum, with health facilities and schools reached marked" caption="Rio Pardo and Taquari valleys: the same pipeline, with population and addresses." >}}
-
-{{< fig src="/img/projects/floods-br/valleys_reached.webp" alt="Two bar charts for the valleys: people reached by municipality, led by Estrela with 11,156 (35%) and Venâncio Aires with 9,606, and share of addresses reached by kind, around 7 to 10% for most kinds" caption="Rio Pardo and Taquari valleys: people reached by municipality." >}}
+Reproduced from the paper's analysis by the open pipeline above.
 
 {{< fig src="/img/projects/floods-br/detoni2025_map_region.webp" alt="Map of the Rio Pardo and Taquari valleys with the flood extent of 6 May 2024 along the rivers, flooded buildings in orange and boxes marking the seven town maps" caption="The flood in the two valleys, with the extent of the town maps." >}}
 
@@ -99,3 +89,11 @@ Produced by the open pipeline above.
 {{< fig src="/img/projects/floods-br/detoni2025_map_marques_de_souza.webp" alt="Map of Marques de Souza and Travesseiro with the flood along the Forqueta River and flooded buildings in both towns" caption="Marques de Souza and Travesseiro." >}}
 
 {{< fig src="/img/projects/floods-br/detoni2025_map_sinimbu.webp" alt="Map of Sinimbu with a narrow flood area along the Pardinho River and flooded buildings along the main street in the town center" caption="Sinimbu." >}}
+
+## Beyond the paper: people reached, from any flood extent
+
+Not part of the published paper. The same pipeline, in the [GitHub repository](https://github.com/carolinafaccin/floods-br), became a general tool: it takes any flood extent in Brazil and returns, by census tract, neighborhood and municipality, the people, households, census addresses by kind (homes, schools, health facilities, shops) and buildings the water reached.
+
+Run on Porto Alegre with the same flood extent of 6 May 2024, it finds **139,349 people (10.4% of the city)** living at addresses the water reached, along with 244 health facilities and 194 schools. Farrapos, Humaitá and Navegantes were entirely inside the flood extent; Sarandi had the most people reached (26,991, half the neighborhood). In the valleys, the water reached the homes of 63,656 people, up to four in ten residents in Muçum and Cruzeiro do Sul.
+
+{{< fig src="/img/projects/floods-br/porto_alegre_map.webp" alt="Map of Porto Alegre with the flood extent of 6 May 2024 in peach along the Guaíba shore and the islands, census addresses reached in orange concentrated in Humaitá, Sarandi, Menino Deus and the Arquipélago, and health facilities and schools reached marked" caption="Porto Alegre: census addresses, health facilities and schools inside the flood extent." >}}

@@ -14,6 +14,10 @@ role: "Integrante da rede: análise estatística e espacial, tipologias, estudos
 data: ["IBGE REGIC (1966–2018)", "Censos IBGE (2010, 2022)", "DEE-RS", "RAIS e CAGED", "Imagens Landsat", "Google Earth", "OpenStreetMap", "Dados municipais", "Trabalho de campo"]
 tools: ["QGIS", "Análise estatística", "Construção de tipologias", "Análise morfológica"]
 links:
+  - title: "Artigo (2024)"
+    url: "https://online.unisc.br/seer/index.php/redes/article/view/19899"
+  - title: "Artigo (2023)"
+    url: "https://online.unisc.br/seer/index.php/redes/article/view/18531"
   - title: "Código no GitHub"
     url: "https://github.com/carolinafaccin/mikripoli"
 ---

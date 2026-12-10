@@ -64,21 +64,11 @@ O relatório técnico foi entregue diretamente a gestores públicos por meio do 
 
 [Leia o artigo (PT/EN)](https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8020): Detoni, Faccin, Silveira, Rorato & Machado (2025), *Eventos climáticos extremos e seus impactos socioespaciais em cidades pequenas do Rio Grande do Sul*.
 
-Depois, reconstruí a análise em um pipeline aberto e reproduzível em Python, que reproduz as contagens publicadas no artigo, e o transformei numa ferramenta geral: o [floods-br](https://github.com/carolinafaccin/floods-br) recebe qualquer mancha de inundação no Brasil e devolve, por setor censitário, bairro e município, as pessoas, os domicílios, os endereços do censo por espécie (moradias, escolas, estabelecimentos de saúde, comércio) e as edificações que a água alcançou.
-
-Em Porto Alegre, com a mesma mancha de 6 de maio de 2024, são **139.349 pessoas (10,4% da cidade)** morando em endereços que a água alcançou, além de 244 estabelecimentos de saúde e 194 escolas. Farrapos, Humaitá e Navegantes ficaram inteiros dentro da mancha; o Sarandi teve o maior número de pessoas alcançadas (26.991, metade do bairro). Nos vales, a água chegou às casas de 63.656 pessoas, até quatro em cada dez moradores em Muçum e Cruzeiro do Sul.
+Depois, reconstruí a análise em um pipeline aberto e reproduzível em Python, que reproduz as contagens publicadas no artigo: [código no GitHub](https://github.com/carolinafaccin/floods-br).
 
 ## Figuras
 
-Produzidas pelo pipeline aberto acima (legendas internas em inglês).
-
-{{< fig src="/img/projects/floods-br/porto_alegre_map.webp" alt="Mapa de Porto Alegre com a mancha de inundação de 6 de maio de 2024 em salmão na orla do Guaíba e nas ilhas, endereços do censo alcançados em laranja concentrados no Humaitá, Sarandi, Menino Deus e Arquipélago, e estabelecimentos de saúde e escolas alcançados marcados" caption="Porto Alegre: endereços do censo, estabelecimentos de saúde e escolas dentro da mancha." >}}
-
-{{< fig src="/img/projects/floods-br/porto_alegre_reached.webp" alt="Dois gráficos de barras de Porto Alegre: pessoas alcançadas por bairro, com o Sarandi (26.991) e o Menino Deus (19.166) à frente, e a proporção de endereços alcançados por espécie, de 24% do comércio e serviços a 11% das moradias" caption="Porto Alegre: pessoas alcançadas por bairro e endereços alcançados por espécie." >}}
-
-{{< fig src="/img/projects/floods-br/valleys_map.webp" alt="Mapa dos vales do Rio Pardo e do Taquari com a mancha de inundação ao longo dos rios e os endereços do censo alcançados em laranja, mais densos em Lajeado, Estrela, Encantado e Muçum, com estabelecimentos de saúde e escolas alcançados marcados" caption="Vales do Rio Pardo e do Taquari: o mesmo pipeline, com população e endereços." >}}
-
-{{< fig src="/img/projects/floods-br/valleys_reached.webp" alt="Dois gráficos de barras dos vales: pessoas alcançadas por município, com Estrela (11.156, 35%) e Venâncio Aires (9.606) à frente, e a proporção de endereços alcançados por espécie, entre 7% e 10% na maioria" caption="Vales do Rio Pardo e do Taquari: pessoas alcançadas por município." >}}
+Reproduzidas da análise do artigo pelo pipeline aberto acima (legendas internas em inglês).
 
 {{< fig src="/img/projects/floods-br/detoni2025_map_region.webp" alt="Mapa dos vales do Rio Pardo e do Taquari com a mancha de inundação de 6 de maio de 2024 ao longo dos rios, edificações inundadas em laranja e retângulos marcando os sete mapas de cidades" caption="A inundação nos dois vales, com a área dos mapas de cidades." >}}
 
@@ -99,3 +89,11 @@ Produzidas pelo pipeline aberto acima (legendas internas em inglês).
 {{< fig src="/img/projects/floods-br/detoni2025_map_marques_de_souza.webp" alt="Mapa de Marques de Souza e Travesseiro com a mancha de inundação ao longo do Rio Forqueta e edificações inundadas nas duas cidades" caption="Marques de Souza e Travesseiro." >}}
 
 {{< fig src="/img/projects/floods-br/detoni2025_map_sinimbu.webp" alt="Mapa de Sinimbu com uma estreita mancha de inundação ao longo do Rio Pardinho e edificações inundadas ao longo da rua principal, no centro" caption="Sinimbu." >}}
+
+## Além do artigo: pessoas alcançadas, a partir de qualquer mancha
+
+Não faz parte do artigo publicado. O mesmo pipeline, no [repositório do GitHub](https://github.com/carolinafaccin/floods-br), virou uma ferramenta geral: recebe qualquer mancha de inundação no Brasil e devolve, por setor censitário, bairro e município, as pessoas, os domicílios, os endereços do censo por espécie (moradias, escolas, estabelecimentos de saúde, comércio) e as edificações que a água alcançou.
+
+Em Porto Alegre, com a mesma mancha de 6 de maio de 2024, são **139.349 pessoas (10,4% da cidade)** morando em endereços que a água alcançou, além de 244 estabelecimentos de saúde e 194 escolas. Farrapos, Humaitá e Navegantes ficaram inteiros dentro da mancha; o Sarandi teve o maior número de pessoas alcançadas (26.991, metade do bairro). Nos vales, a água chegou às casas de 63.656 pessoas, até quatro em cada dez moradores em Muçum e Cruzeiro do Sul.
+
+{{< fig src="/img/projects/floods-br/porto_alegre_map.webp" alt="Mapa de Porto Alegre com a mancha de inundação de 6 de maio de 2024 em salmão na orla do Guaíba e nas ilhas, endereços do censo alcançados em laranja concentrados no Humaitá, Sarandi, Menino Deus e Arquipélago, e estabelecimentos de saúde e escolas alcançados marcados" caption="Porto Alegre: endereços do censo, estabelecimentos de saúde e escolas dentro da mancha." >}}

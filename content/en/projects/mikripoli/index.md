@@ -14,6 +14,10 @@ role: "Network member: statistical and spatial data analysis, typologies, compar
 data: ["IBGE REGIC (1966–2018)", "IBGE censuses (2010, 2022)", "DEE-RS", "RAIS and CAGED", "Landsat imagery", "Google Earth", "OpenStreetMap", "Municipal data", "Fieldwork"]
 tools: ["QGIS", "Statistical analysis", "Typology building", "Morphological analysis"]
 links:
+  - title: "Paper (2024)"
+    url: "https://online.unisc.br/seer/index.php/redes/article/view/19899"
+  - title: "Paper (2023)"
+    url: "https://online.unisc.br/seer/index.php/redes/article/view/18531"
   - title: "Code on GitHub"
     url: "https://github.com/carolinafaccin/mikripoli"
 ---
