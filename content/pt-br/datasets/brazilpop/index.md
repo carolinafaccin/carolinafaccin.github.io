@@ -11,9 +11,12 @@ dataset:
   license: "CC BY 4.0"
   doi: "10.5281/zenodo.22918300"
   code: "https://github.com/iporepos/build-brazilpop"
+  code_extension: "https://github.com/carolinafaccin/brazilpop"
 ---
 
 Grades raster (GeoTIFF) de todo o Brasil com estimativas de população e contagens de endereços dos censos de 2010 e 2022, a partir do Cadastro Nacional de Endereços para Fins Estatísticos (CNEFE/IBGE). A população é distribuída pelos endereços por desagregação dasimétrica dos totais dos setores censitários. As camadas formam três grupos: população, tipo de endereço e subtipo de domicílio.
+
+As grades estão sendo estendidas para trás, até os censos de 1991 e 2000, nas mesmas três grades e com os mesmos nomes de camada, para que os quatro censos possam ser comparados célula a célula. O código da extensão e a validação contra o censo estão no GitHub; as grades de 1991 e 2000 serão publicadas no Zenodo.
 
 {{< dataset-links >}}
 

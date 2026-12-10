@@ -11,9 +11,12 @@ dataset:
   license: "CC BY 4.0"
   doi: "10.5281/zenodo.22918300"
   code: "https://github.com/iporepos/build-brazilpop"
+  code_extension: "https://github.com/carolinafaccin/brazilpop"
 ---
 
 Raster grids (GeoTIFF) covering all of Brazil with population estimates and address counts for the 2010 and 2022 censuses, derived from the national address register (CNEFE/IBGE). Population is allocated to addresses by dasymetric disaggregation of census tract totals. Layers come in three groups: population, address type and household subtype.
+
+The grids are being extended back to the 1991 and 2000 censuses, on the same three grids and with the same layer names, so the four censuses can be compared cell by cell. The code of the extension and its validation against the census are on GitHub; the 1991 and 2000 grids will be published on Zenodo.
 
 {{< dataset-links >}}
 
