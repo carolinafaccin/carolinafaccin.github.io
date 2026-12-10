@@ -27,7 +27,7 @@ PROJECTS = {
                                 "detoni2025_map_encantado_mucum", "detoni2025_map_santa_cruz",
                                 "detoni2025_map_rio_pardo", "detoni2025_map_candelaria",
                                 "detoni2025_map_marques_de_souza", "detoni2025_map_sinimbu"]),
-    "urb-frag": ("urb-frag", ["map_index", "index_profile", "map_indicators", "map_expansion",
+    "urb-frag": ("urban-fragmentation-scs", ["map_index", "index_profile", "map_indicators", "map_expansion",
                               "growth_and_developments", "map_location"]),
     "mikripoli": ("mikripoli", ["map_tracts", "map_neighborhoods"]),
     "financialization-br": ("financialization-br", ["a25_graficos_1_3_lancamentos", "a25_figura_1_lancamentos_bairros",

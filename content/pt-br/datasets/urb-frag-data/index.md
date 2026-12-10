@@ -10,7 +10,7 @@ dataset:
   format: "GeoPackage, PDF"
   license: "CC BY 4.0"
   doi: "10.5281/zenodo.16423545"
-  code: "https://github.com/carolinafaccin/urb-frag"
+  code: "https://github.com/carolinafaccin/urban-fragmentation-scs"
   project: "/projects/urb-frag"
   paper:
     title: "Tese de doutorado"

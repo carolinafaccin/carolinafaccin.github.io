@@ -17,7 +17,7 @@ links:
   - title: "PhD thesis (PT)"
     url: "https://lume.ufrgs.br/handle/10183/294929"
   - title: "Code on GitHub"
-    url: "https://github.com/carolinafaccin/urb-frag"
+    url: "https://github.com/carolinafaccin/urban-fragmentation-scs"
   - title: "Dataset"
     page: "/datasets/urb-frag-data"
 ---
@@ -71,7 +71,7 @@ The index and the database offer a diagnosis that can be updated and reused to i
 - [Faccin (2025)](https://editorarealize.com.br/artigo/visualizar/122487) (PT): paper presented at XXI ENANPUR.
 - [Faccin, Costa & Silveira (2026)](https://doi.org/10.5216/ag.v20i1.83530) (PT): socio-environmental vulnerability across the 144 census tracts, through factor and cluster analysis of 25 indicators, in *Ateliê Geográfico*.
 
-I later rebuilt the index and the figures as an open, reproducible Python pipeline from the thesis dataset, checked against the numbers in the thesis: [code and figures on GitHub](https://github.com/carolinafaccin/urb-frag).
+I later rebuilt the index and the figures as an open, reproducible Python pipeline from the thesis dataset, checked against the numbers in the thesis: [code and figures on GitHub](https://github.com/carolinafaccin/urban-fragmentation-scs).
 
 ## Figures
 
