@@ -27,11 +27,19 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import brand  # noqa: E402
 
-SOURCES = Path(json.load(open(ROOT.parent / "brazilpop" / "config" / "config.local.json", encoding="utf-8"))["sources_dir"])
+
+
+def sibling(name):
+    """A repository next to this one, in the same folder or in a sibling group folder."""
+    found = sorted(ROOT.parent.parent.glob(f"*/{name}"))
+    return found[0] if found else ROOT.parent / name
+
+
+SOURCES = Path(json.load(open(sibling("brazilpop") / "config" / "config.local.json", encoding="utf-8"))["sources_dir"])
 ZIP = SOURCES / "possantti/brazilpop/v6.0.1/t0/BRAZILPOP_V6_POPULATION_01K_BRAZIL_2010.zip"
 TIF = f"/vsizip/{ZIP}/POPULATION_01K_BRAZIL_2010/BRAZILPOP_V6_POPULATION_RESIDENT_01K_BRAZIL_2010.tif"
 OUT = ROOT / "static/img/datasets/brazilpop/population_2010.webp"
-FONTS = ROOT.parent / "lina-brand/fonts/source-code-pro"
+FONTS = sibling("lina-brand") / "fonts/source-code-pro"
 
 BINS = [1, 10, 100, 1000, 5000, 1e9]  # people per km²
 CMAP = ListedColormap(brand.LARANJA)
