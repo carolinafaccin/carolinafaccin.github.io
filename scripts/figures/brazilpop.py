@@ -3,11 +3,12 @@ with zooms on São Paulo and Porto Alegre. The national map averages 3x3 cells, 
 show people per km². Text is limited to numbers and place names, so the
 same figure serves both languages (the caption on the page says what it is).
 
-Reads the GeoTIFF from the brazilpop outputs_dir on Google Drive (see ~/Repositories/private/brazilpop,
-config/config.local.json) and writes static/img/datasets/brazilpop/population_2010.webp.
+Reads the 2010 population GeoTIFF of BrazilPop V6 (the Zenodo zip, in the sources_dir of the
+brazilpop repository next to this one, set in its config/config.local.json) and writes
+static/img/datasets/brazilpop/population_2010.webp.
 
 Usage: python scripts/figures/brazilpop.py   (needs rasterio, matplotlib and Pillow,
-e.g. ~/Repositories/private/brazilpop/venv/bin/python)
+e.g. the venv of the brazilpop repository)
 """
 import io
 import json
@@ -26,8 +27,9 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import brand  # noqa: E402
 
-OUTPUTS = Path(json.load(open(ROOT.parent / "brazilpop" / "config" / "config.local.json"))["outputs_dir"])
-TIF = OUTPUTS / "rasters/2010/01K/BRAZILPOP_POPULACAO-2010_01K_BRAZIL_2010.tif"
+SOURCES = Path(json.load(open(ROOT.parent / "brazilpop" / "config" / "config.local.json", encoding="utf-8"))["sources_dir"])
+ZIP = SOURCES / "possantti/brazilpop/v6.0.1/t0/BRAZILPOP_V6_POPULATION_01K_BRAZIL_2010.zip"
+TIF = f"/vsizip/{ZIP}/POPULATION_01K_BRAZIL_2010/BRAZILPOP_V6_POPULATION_RESIDENT_01K_BRAZIL_2010.tif"
 OUT = ROOT / "static/img/datasets/brazilpop/population_2010.webp"
 FONTS = ROOT.parent / "lina-brand/fonts/source-code-pro"
 
