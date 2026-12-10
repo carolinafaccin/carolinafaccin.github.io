@@ -80,3 +80,9 @@ Produced by the open pipeline above.
 {{< fig src="/img/projects/coastal/landcover_change.webp" alt="Three stacked area charts of land cover by group from 1985 to 2023 for Osório, Tramandaí and Imbé, with the urban class growing at the top while beach and dune, restinga and wetland shrink" caption="Land cover by group, 1985–2023." >}}
 
 {{< fig src="/img/projects/coastal/map_landcover.webp" alt="Land-cover maps of Osório, Tramandaí and Imbé in 1985 and 2023, with urban area in orange along the coast, forestry plantations in dark rust spreading inland and a beach and dune strip in yellow in the south" caption="Land cover in 1985 and 2023." >}}
+
+## Beyond the paper: the whole Brazilian coast
+
+Not part of the published paper. The same pipeline, in the [GitHub repository](https://github.com/carolinafaccin/coastal), asks the paper's question for the 279 municipalities facing the sea (MapBiomas Collection 10): the coastal urban area doubled from 1985 to 2023, and 424 km² of coastal ecosystems became urban land, 12% of the new urban area, mostly restinga.
+
+{{< fig src="/img/projects/coastal/national_map.webp" alt="Map of Brazil with the 279 municipalities facing the sea as circles sized by the coastal ecosystem area that became urban, largest in Macapá, Bertioga, Rio de Janeiro, São Francisco do Sul, Aquiraz and Luís Correia" caption="The whole coast: coastal ecosystem area that became urban, 1985–2023." >}}

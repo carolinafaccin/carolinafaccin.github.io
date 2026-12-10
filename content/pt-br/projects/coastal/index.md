@@ -80,3 +80,9 @@ Produzidas pelo pipeline aberto acima (legendas internas em inglês).
 {{< fig src="/img/projects/coastal/landcover_change.webp" alt="Três gráficos de área empilhada da cobertura do solo por grupo de 1985 a 2023 em Osório, Tramandaí e Imbé, com a classe urbana crescendo no topo enquanto praia e duna, restinga e banhado diminuem" caption="Cobertura do solo por grupo, 1985–2023." >}}
 
 {{< fig src="/img/projects/coastal/map_landcover.webp" alt="Mapas de cobertura do solo de Osório, Tramandaí e Imbé em 1985 e 2023, com área urbana em laranja ao longo da costa, silvicultura em ferrugem avançando para o interior e uma faixa de praia e duna em amarelo no sul" caption="Cobertura do solo em 1985 e 2023." >}}
+
+## Além do artigo: a costa brasileira inteira
+
+Não faz parte do artigo publicado. O mesmo pipeline, no [repositório do GitHub](https://github.com/carolinafaccin/coastal), faz a pergunta do artigo para os 279 municípios defrontantes com o mar (Coleção 10 do MapBiomas): a área urbana costeira dobrou de 1985 a 2023, e 424 km² de ecossistemas costeiros viraram área urbana, 12% da área urbana nova, sobretudo restinga.
+
+{{< fig src="/img/projects/coastal/national_map.webp" alt="Mapa do Brasil com os 279 municípios defrontantes com o mar como círculos do tamanho da área de ecossistema costeiro que virou área urbana, maiores em Macapá, Bertioga, Rio de Janeiro, São Francisco do Sul, Aquiraz e Luís Correia" caption="A costa inteira: ecossistema costeiro que virou área urbana, 1985–2023." >}}
