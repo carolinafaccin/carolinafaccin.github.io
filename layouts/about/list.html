@@ -9,7 +9,7 @@
     {{ if not .Lastmod.IsZero }}
     <p class="text-sm text-neutral-500 dark:text-neutral-400 mt-1">
       {{ if eq .Site.Language.Lang "pt-br" }}Atualizado:{{ else }}Updated:{{ end }}
-      {{ .Lastmod.Format "2 January 2006" }}
+      {{ .Lastmod | time.Format ":date_long" }}
     </p>
     {{ end }}
   </header>

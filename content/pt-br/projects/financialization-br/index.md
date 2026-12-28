@@ -5,11 +5,11 @@ aliases: ["/projects/financialization-poa/"]
 categories:
   - "Habitação e Desigualdade"
 draft: false
-summary: "Studios e apartamentos compactos vendidos como investimento, domicílios vazios e população em queda: um olhar reprodutível sobre a produção imobiliária de Porto Alegre de 2007 a 2024."
+summary: "Studios e apartamentos compactos vendidos como investimento, domicílios vazios e população em queda: um olhar reproduzível sobre a produção imobiliária de Porto Alegre de 2007 a 2024."
 period: "2024–2026"
 location: "Porto Alegre, RS"
 partners: "PROPUR/UFRGS; Nicole Leal de Almeida (autora principal); Heleniza Ávila Campos"
-role: "Coautora: organização dos dados, análise espacial e mapas; pipeline reprodutível que refaz as figuras do artigo a partir dos dados originais e do Censo."
+role: "Coautora: organização dos dados, análise espacial e mapas; pipeline reproduzível que refaz as figuras do artigo a partir dos dados originais e do Censo."
 data: ["Censo do Mercado Imobiliário (2007–2018) e Panorama do Mercado Imobiliário (set. 2024), Sinduscon-RS", "Censos IBGE 2000, 2010 e 2022 e CNEFE (2010, 2022)", "Sites das incorporadoras (Melnick, Cyrela Goldsztein)", "Anúncios do ZAP Imóveis (out. 2026)"]
 tools: ["Python", "GeoPandas", "QGIS", "Dados censitários"]
 links:
@@ -49,7 +49,7 @@ Empreendimentos compactos da Melnick e da Cyrela Goldsztein (2020–2024), com a
 Mediana do preço anunciado por m² por bairro (ZAP Imóveis)
 {{< /step >}}
 {{< step label="Resultados" accent="true" >}}
-Artigo revisado por pares e figuras reprodutíveis
+Artigo revisado por pares e figuras reproduzíveis
 {{< /step >}}
 {{< /flow >}}
 
@@ -62,7 +62,7 @@ Artigo revisado por pares e figuras reprodutíveis
 
 ## Por que importa
 
-A produção de moradia em Porto Alegre responde mais a investidores em busca de renda de aluguel do que às famílias que precisam de casa. As unidades compactas se concentram onde a terra é mais valorizada, enquanto o estoque de domicílios vazios cresce e a habitação de menor renda é empurrada para as bordas. O pipeline reprodutível permite atualizar esses números a cada novo Censo ou relatório de mercado.
+A produção de moradia em Porto Alegre responde mais a investidores em busca de renda de aluguel do que às famílias que precisam de casa. As unidades compactas se concentram onde a terra é mais valorizada, enquanto o estoque de domicílios vazios cresce e a habitação de menor renda é empurrada para as bordas. O pipeline reproduzível permite atualizar esses números a cada novo Censo ou relatório de mercado.
 
 Este projeto continua a pesquisa sobre produção imobiliária de [Condomínios Fechados em Porto Alegre]({{< ref "/projects/housing-poa" >}}).
 

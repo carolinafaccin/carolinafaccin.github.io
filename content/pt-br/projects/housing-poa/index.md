@@ -62,7 +62,7 @@ Base aberta (Zenodo) e artigo científico
 - **1.024 condomínios fechados** em 77 dos 94 bairros da cidade: 459 horizontais (casas), 560 verticais (blocos e torres) e 5 mistos.
 - **Nove tipologias** de condomínios fechados, cada uma associada a um segmento social. Os condomínios com equipamentos de lazer tendem ao topo: 60% das torres com equipamentos (B2) e 68% dos conjuntos de casas com equipamentos (C2) estão em setores censitários das duas classes de renda mais altas.
 - Uma clara **segregação morfológica**: condomínios horizontais de pequena escala (sobrados e casas) predominam na Zona Sul, enquanto torres de alto padrão se concentram na Zona Centro-Leste.
-- Comparações detalhadas entre bairros contrastantes: Boa Vista e Jardim Europa, ao norte; Tristeza e Camaquã, ao sul.
+- Comparações detalhadas entre bairros contrastantes: Boa Vista e Jardim Europa, no centro-leste; Tristeza e Camaquã, ao sul.
 
 ## Por que importa
 

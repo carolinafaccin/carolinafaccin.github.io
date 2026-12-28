@@ -19,8 +19,8 @@ The municipal susceptibility maps for landslides, mass flows and floods publishe
 {{< dataset-links >}}
 
 {{< figs cols="2" >}}
-{{< fig src="/img/datasets/sgb-susceptibility/panorama_nacional.webp" alt="Map of Brazil with the municipalities that have a susceptibility map in orange, concentrated in the Southeast and along the coast, and bars with the share of municipalities covered by region: Southeast 28%, South 16%, North 13%, Northeast 6%, Center-West 4%" caption="Municipalities in the base (in Portuguese)." >}}
-{{< fig src="/img/datasets/sgb-susceptibility/exemplo_encantado.webp" alt="Two maps of Encantado, RS: landslide susceptibility in three shades of rust covering the hillsides, 28% of the area high; flood susceptibility in three shades of blue along the Taquari River and its tributaries, 8% of the area high" caption="Example: Encantado, RS (in Portuguese)." >}}
+{{< fig src="/img/datasets/sgb-susceptibility/national_overview.webp" alt="Map of Brazil with the municipalities that have a susceptibility map in orange, concentrated in the Southeast and along the coast, and bars with the share of municipalities covered by region: Southeast 28%, South 16%, North 13%, Northeast 6%, Center-West 4%" caption="Municipalities in the base." >}}
+{{< fig src="/img/datasets/sgb-susceptibility/encantado_example.webp" alt="Two maps of Encantado, RS: landslide susceptibility in three shades of rust covering the hillsides, 28% of the area high; flood susceptibility in three shades of blue along the Taquari River and its tributaries, 8% of the area high" caption="Example: Encantado, RS." >}}
 {{< /figs >}}
 
 {{< dataset >}}

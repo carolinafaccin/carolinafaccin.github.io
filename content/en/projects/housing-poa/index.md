@@ -62,7 +62,7 @@ Open dataset (Zenodo) and peer-reviewed paper
 - **1,024 gated communities** in 77 of the city's 94 neighborhoods: 459 horizontal (houses), 560 vertical (apartment blocks and towers) and 5 mixed.
 - **Nine typologies** of gated communities, each associated with a different social segment. Communities with shared amenities lean to the top: 60% of the towers with amenities (B2) and 68% of the house clusters with amenities (C2) sit in census tracts of the two highest income classes.
 - A clear **morphological segregation**: small-scale horizontal condominiums (townhouses and single-family homes) predominate in the South Zone, while high-rise towers for high-income households concentrate in the Center-East Zone.
-- Detailed comparisons of contrasting neighborhoods: Boa Vista and Jardim Europa in the north, Tristeza and Camaquã in the south.
+- Detailed comparisons of contrasting neighborhoods: Boa Vista and Jardim Europa in the center-east, Tristeza and Camaquã in the south.
 
 ## Why it matters
 

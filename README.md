@@ -75,7 +75,7 @@ Cada projeto é um *page bundle* com a página em Markdown e a imagem de capa:
 ```bash
 hugo new content/en/projects/meu-projeto/index.md
 # crie também content/pt-br/projects/meu-projeto/index.md
-# adicione a capa feature.png em cada pasta
+# adicione a capa feature.jpg em cada pasta
 ```
 
 No *front matter*, use `categories` (alimenta o filtro de categorias) e
@@ -86,7 +86,3 @@ No *front matter*, use `categories` (alimenta o filtro de categorias) e
 Automático: qualquer `push` na branch `main` dispara o workflow
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), que compila o
 site com `hugo --minify` e publica no GitHub Pages. Não há passo manual.
-
-## Mais detalhes
-
-Veja [CLAUDE.md](CLAUDE.md) para a arquitetura completa do projeto.
