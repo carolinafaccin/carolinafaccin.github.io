@@ -7,11 +7,10 @@ categories:
 draft: false
 summary: "Quatro décadas de dados de cobertura do solo por satélite mostram como o crescimento impulsionado pelo turismo no Litoral Norte gaúcho ampliou a área urbanizada em 60% e avançou sobre dunas, banhados e restingas."
 period: "2025–2026"
-location: "Osório, Tramandaí e Imbé, Litoral Norte do RS"
-partners: "Coautoria com Juliana Lombard de Souza e Guilherme Kruger Dalcin"
-role: "Autora principal: desenho da pesquisa, processamento de dados em Python, análise espacial e mapas."
-data: ["MapBiomas uso e cobertura da terra (1985–2023)", "Censos demográficos IBGE (1991–2022)", "Google Open Buildings"]
-tools: ["Python (GeoPandas, Matplotlib)", "Análise de mudança de cobertura do solo", "Pipeline reproduzível"]
+location: "Litoral Norte do RS"
+partners: "Juliana Lombard de Souza, Guilherme Kruger Dalcin"
+role: "Primeira autora"
+tools: ["Python"]
 links:
   - title: "Artigo (2026)"
     url: "https://seer.ufrgs.br/index.php/paraonde/article/view/150243"
@@ -23,13 +22,13 @@ links:
 Como a urbanização impulsionada pelo turismo está transformando o Litoral Norte do Rio Grande do Sul, e qual o efeito sobre ecossistemas costeiros sensíveis?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
 O Litoral Norte é uma das regiões que mais crescem no estado. Turismo sazonal, segundas residências e migração permanente formaram uma faixa urbana quase contínua ao longo da costa. A pergunta não era só *quanto* as cidades cresceram, mas *sobre o quê*: dunas, restingas e banhados que protegem a costa e são difíceis de recuperar depois de ocupados.
 
-{{< fig src="/img/projects/coastal/photo_tramandai_river.webp" alt="Vista do alto de um prédio sobre o Rio Tramandaí em direção ao mar, com Imbé na margem esquerda e Tramandaí na direita, casas baixas nas duas margens e uma única torre de apartamentos perto da foz" caption="O Rio Tramandaí entre Imbé (à esquerda) e Tramandaí (à direita), verão de 2017." credit="Foto: Daniel Oliveira de Oliveira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_do_Rio_Tramandaí.jpg)" >}}
+{{< fig src="/img/projects/coastal/photo_tramandai_river.webp" pos="50% 35%" alt="Vista do alto de um prédio sobre o Rio Tramandaí em direção ao mar, com Imbé na margem esquerda e Tramandaí na direita, casas baixas nas duas margens e uma única torre de apartamentos perto da foz" caption="O Rio Tramandaí entre Imbé (à esquerda) e Tramandaí (à direita), verão de 2017." credit="Foto: Daniel Oliveira de Oliveira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_do_Rio_Tramandaí.jpg)" >}}
 
 ## Abordagem
 
@@ -96,3 +95,5 @@ Produzidas pelo pipeline aberto acima (legendas internas em inglês).
 Não faz parte do artigo publicado. O mesmo pipeline, no [repositório do GitHub](https://github.com/carolinafaccin/coastal), faz a pergunta do artigo para os 279 municípios defrontantes com o mar (Coleção 10 do MapBiomas): a área urbana costeira dobrou de 1985 a 2023, e 424 km² de ecossistemas costeiros viraram área urbana, 12% da área urbana nova, sobretudo restinga.
 
 {{< fig src="/img/projects/coastal/national_map.webp" alt="Mapa do Brasil com os 279 municípios defrontantes com o mar como círculos do tamanho da área de ecossistema costeiro que virou área urbana, maiores em Macapá, Bertioga, Rio de Janeiro, São Francisco do Sul, Aquiraz e Luís Correia" caption="A costa inteira: ecossistema costeiro que virou área urbana, 1985–2023." >}}
+
+{{< facts >}}

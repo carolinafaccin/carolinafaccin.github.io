@@ -6,11 +6,10 @@ categories:
 draft: false
 summary: "How medium-sized cities like Santa Maria, Santa Cruz do Sul and Lajeado concentrate public and corporate management functions, and what that means for the regions that depend on them."
 period: "2021–2025"
-location: "Santa Maria, Santa Cruz do Sul and Lajeado, Rio Grande do Sul, Brazil"
-partners: "Regional development research group led by Rogério Leandro Lima da Silveira"
-role: "Lead author of the Santa Maria chapter and co-author of the Santa Cruz do Sul and Lajeado chapter: secondary data analysis, fieldwork, interviews and maps."
-data: ["IBGE (Regions of Influence of Cities, Territorial Management)", "RAIS", "IPEA", "COMEX STAT", "Fieldwork", "Semi-structured interviews"]
-tools: ["QGIS", "Excel", "Interviews", "Network and flow analysis"]
+location: "Santa Maria, Santa Cruz do Sul and Lajeado, Brazil"
+partners: "Research group led by Rogério Leandro Lima da Silveira"
+role: "First author of one chapter and co-author of another"
+tools: ["QGIS", "Excel"]
 links:
   - title: "E-book (PT)"
     url: "https://pedroejoaoeditores.com.br/produto/cidades-medias-gestao-territorial-e-desenvolvimento-regional/"
@@ -20,13 +19,13 @@ links:
 What role do medium-sized cities play in organizing their regions, and how do they structure flows of people, capital and information?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
 Outside metropolitan areas, a few medium-sized cities host the regional offices of state agencies, universities, hospitals and company branches. These **management functions** decide where services are delivered and where investment flows, but they are rarely measured explicitly in regional planning.
 
-{{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/photo_santa_maria.webp" alt="Santa Maria seen from a distance: houses and apartment towers climbing toward a long forested ridge, with warehouse roofs in the foreground" caption="Santa Maria, a regional hub in central Rio Grande do Sul, in 2008." credit="Photo: Clube Trekking Santa Maria, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_de_Santa_Maria_(RS).jpg)" >}}
+{{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/photo_santa_maria.webp" pos="50% 35%" alt="Santa Maria seen from a distance: houses and apartment towers climbing toward a long forested ridge, with warehouse roofs in the foreground" caption="Santa Maria, a regional hub in central Rio Grande do Sul, in 2008." credit="Photo: Clube Trekking Santa Maria, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_de_Santa_Maria_(RS).jpg)" >}}
 
 ## Approach
 
@@ -66,3 +65,5 @@ Understanding which cities concentrate management functions helps target investm
 {{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/territorial-mgmt_01.webp" alt="First page of chapter 7, on Planning Region 8 and the medium-sized city of Santa Maria, by Carolina Rezende Faccin, Rogério Leandro Lima da Silveira, Margarete Panerai Araújo and Cheila Carine Seibert" caption="Chapter 7: Santa Maria." >}}
 {{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/territorial-mgmt_02.webp" alt="First page of chapter 2, on the centrality and territorial management of Santa Cruz do Sul and Lajeado, by Rogério Leandro Lima da Silveira, Carolina Rezende Faccin, Carlos Stavizki Júnior, Brenda Eckel Machado and Cheila Carine Seibert" caption="Chapter 2: Santa Cruz do Sul and Lajeado." >}}
 {{< /figs >}}
+
+{{< facts >}}

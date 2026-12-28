@@ -7,11 +7,10 @@ categories:
 draft: false
 summary: "Studios and compact apartments sold as investments, empty dwellings and a shrinking population: a reproducible look at real estate production in Porto Alegre from 2007 to 2024."
 period: "2024–2026"
-location: "Porto Alegre, Rio Grande do Sul, Brazil"
-partners: "PROPUR/UFRGS; Nicole Leal de Almeida (lead author); Heleniza Ávila Campos"
-role: "Co-author: data organization, spatial analysis and maps; reproducible pipeline that rebuilds the paper's figures from the original data and the census."
-data: ["Sinduscon-RS real estate census (2007–2018) and market report (Sept 2024)", "IBGE Census 2000, 2010 and 2022 and CNEFE address files (2010, 2022)", "Developers' websites (Melnick, Cyrela Goldsztein)", "ZAP Imóveis listings (Oct 2026)"]
-tools: ["Python", "GeoPandas", "QGIS", "Census data"]
+location: "Porto Alegre, Brazil"
+partners: "Nicole Leal de Almeida (first author), Heleniza Ávila Campos, PROPUR/UFRGS"
+role: "Co-author: data, spatial analysis and maps"
+tools: ["Python", "QGIS"]
 links:
   - title: "Paper (2025)"
     url: "http://dx.doi.org/10.1590/2236-9996.2025-6469490-pt"
@@ -23,7 +22,7 @@ links:
 Who is the housing being built in Porto Alegre for, if the city keeps adding dwellings while it loses residents?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
@@ -80,3 +79,5 @@ Rebuilt from the paper's data and the census (text in Portuguese).
 {{< fig src="/img/projects/financialization-br/a25_figura_2_nao_ocupados_crescimento.webp" alt="Two maps of Porto Alegre neighborhoods: the share of dwellings not occupied in 2022, highest in Centro Histórico, Praia de Belas and Floresta, and the growth of private dwellings from 2010 to 2022, highest in Restinga, Lomba do Pinheiro and Mário Quintana at the periphery, with a few neighborhoods losing dwellings" caption="Dwellings not occupied (2022) and growth of dwellings (2010–2022) by neighborhood (Figure 2)." >}}
 
 {{< fig src="/img/projects/financialization-br/a25_figura_3_preco_studios.webp" alt="Two maps of Porto Alegre neighborhoods: median asking price per square meter of apartments for sale, highest in the center-east, and the number of studio and one-bedroom developments by Melnick and Cyrela Goldsztein from 2020 to 2024, all in a cluster of central and east-central neighborhoods" caption="Price per m² (Oct 2026) and compact developments of Melnick and Cyrela Goldsztein, 2020–2024 (Figure 3)." >}}
+
+{{< facts >}}

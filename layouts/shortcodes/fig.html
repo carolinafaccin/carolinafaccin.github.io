@@ -1,10 +1,11 @@
 {{/* Standard project figure: image + caption. Click to zoom (theme medium-zoom).
      credit (optional, markdown): author and license of a third-party photo, shown under the caption.
+     Figures with a credit are photos: shown in 16:9; pos (optional, CSS object-position, e.g. "50% 70%") sets which part stays in view.
      width and height come from the file in static/, so the page does not jump while images load. */}}
 {{- $src := .Get "src" -}}
 {{- $file := path.Join "static" $src }}
-<figure class="cf-fig">
-  <img src="{{ $src | relURL }}" alt="{{ .Get "alt" }}"{{ if fileExists $file }}{{ with images.Config $file }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}{{ end }} loading="lazy" decoding="async">
+<figure class="cf-fig{{ if .Get "credit" }} cf-fig--photo{{ end }}">
+  <img src="{{ $src | relURL }}" alt="{{ .Get "alt" }}"{{ if fileExists $file }}{{ with images.Config $file }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}{{ end }}{{ with .Get "pos" }} style="object-position: {{ . | safeCSS }}"{{ end }} loading="lazy" decoding="async">
   {{ if or (.Get "caption") (.Get "credit") }}<figcaption>
     {{- with .Get "caption" }}{{ . | markdownify }}{{ end -}}
     {{- with .Get "credit" }} <span class="cf-fig__credit">{{ . | markdownify }}</span>{{ end -}}

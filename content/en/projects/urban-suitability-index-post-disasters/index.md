@@ -7,11 +7,10 @@ categories:
 draft: false
 summary: "After the 2023–2024 floods, where can seven devastated towns in the Taquari Valley safely rebuild? A multicriteria suitability model that turned risk maps into priority-occupation guidelines for the State Government."
 period: "2024–2025"
-location: "Taquari Valley, Rio Grande do Sul, Brazil: Arroio do Meio, Colinas, Cruzeiro do Sul, Encantado, Estrela, Muçum and Roca Sales"
-partners: "SEDUR/RS (State Secretariat of Urban and Metropolitan Development), Univates, municipal governments"
-role: "Geospatial analyst on the georeferencing team: spatial data processing, multicriteria suitability modeling and map production for the municipal reports."
-data: ["MapBiomas land cover (2022)", "IBGE urbanized areas (2019)", "FEPAM/SEMA cartographic base", "ANADEM terrain model", "UFRGS landslide-scar mapping (May 2024)", "IPH/UFRGS hydraulic data"]
-tools: ["QGIS", "Python", "Multicriteria analysis", "Raster map algebra (10 m)"]
+location: "Seven municipalities in the Taquari Valley, Brazil"
+partners: "SEDUR/RS, Univates, municipal governments"
+role: "Geospatial analyst"
+tools: ["QGIS", "Python"]
 links:
   - title: "Interactive maps"
     url: "https://iede.rs.gov.br/portal/apps/experiencebuilder/experience/?id=1dea216a43a6431f8a221b08e54cc43f"
@@ -21,7 +20,7 @@ links:
 How can we define where to rebuild after a disaster — safely, quickly and on a tight budget?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
@@ -116,3 +115,5 @@ Technical reports delivered to [SEDUR](https://www.sedur.rs.gov.br/cidades), in 
 {{< fig src="/img/projects/urban-suitability-index-post-disasters/urban-suitability_10.webp" alt="Map of Roca Sales' urban area showing urban growth in 2004, 2014 and 2024 in yellow, orange and red, high-risk zones and numbered residential subdivisions" caption="Roca Sales: urban growth 2004–2024 and new subdivisions." >}}
 {{< fig src="/img/projects/urban-suitability-index-post-disasters/urban-suitability_11.webp" alt="Choropleth map of Roca Sales census tracts in shades of blue showing the share of households supplied by wells, darker in the rural center of the municipality" caption="Roca Sales: share of households relying on wells (Census 2022)." >}}
 {{< /figs >}}
+
+{{< facts >}}

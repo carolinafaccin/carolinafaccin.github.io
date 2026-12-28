@@ -9,10 +9,9 @@ aliases: ["/projects/floods-in-small-cities/", "/projects/floods-rs-2024/"]
 summary: "Um diagnóstico geoespacial rápido, feito por uma força-tarefa voluntária de pesquisadores, sobre quais edificações as enchentes de maio de 2024 atingiram nas pequenas cidades dos vales do Rio Pardo e do Taquari, entregue a gestores regionais."
 period: "2024"
 location: "Vale do Rio Pardo, Vale do Taquari e Porto Alegre, RS"
-partners: "Força-tarefa voluntária de pesquisadores; relatório entregue a gestores públicos via COREDE Vale do Rio Pardo"
-role: "Coautora do relatório técnico e do artigo; responsável pela análise geoespacial que identificou as áreas urbanas e edificações atingidas pela inundação."
-data: ["Mancha de inundação IPH/UFRGS (6 maio 2024)", "Google Open Buildings", "Setores censitários IBGE (2010, 2022) e endereços (CNEFE 2022)", "Pontos de população BrazilPop (2022)", "Rodovias DAER-RS"]
-tools: ["QGIS", "Python", "Análise de sobreposição espacial", "Análise documental de instrumentos de planejamento"]
+partners: "Força-tarefa voluntária de pesquisadores, COREDE Vale do Rio Pardo"
+role: "Coautora: análise geoespacial"
+tools: ["QGIS", "Python"]
 links:
   - title: "Artigo (2025)"
     url: "https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8020"
@@ -24,7 +23,7 @@ links:
 Nas semanas seguintes às enchentes de 2024, como pesquisadores poderiam oferecer aos pequenos municípios um retrato rápido e confiável do que foi atingido?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
@@ -97,3 +96,5 @@ Não faz parte do artigo publicado. O mesmo pipeline, no [repositório do GitHub
 Em Porto Alegre, com a mesma mancha de 6 de maio de 2024, são **139.349 pessoas (10,4% da cidade)** morando em endereços que a água alcançou, além de 244 estabelecimentos de saúde e 194 escolas. Farrapos, Humaitá e Navegantes ficaram inteiros dentro da mancha; o Sarandi teve o maior número de pessoas alcançadas (26.991, metade do bairro). Nos vales, a água chegou às casas de 63.656 pessoas, até quatro em cada dez moradores em Muçum e Cruzeiro do Sul.
 
 {{< fig src="/img/projects/floods-br/porto_alegre_map.webp" alt="Mapa de Porto Alegre com a mancha de inundação de 6 de maio de 2024 em salmão na orla do Guaíba e nas ilhas, endereços do censo alcançados em laranja concentrados no Humaitá, Sarandi, Menino Deus e Arquipélago, e estabelecimentos de saúde e escolas alcançados marcados" caption="Porto Alegre: endereços do censo, estabelecimentos de saúde e escolas dentro da mancha." >}}
+
+{{< facts >}}

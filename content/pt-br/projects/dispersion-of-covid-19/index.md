@@ -6,18 +6,15 @@ categories:
 draft: false
 summary: "Um banco de dados PostGIS e mapas acompanhando como a Covid-19 se espalhou pelos 497 municípios do Rio Grande do Sul, seguindo eixos de deslocamento, frigoríficos e a rede urbana."
 period: "2020–2022"
-location: "Rio Grande do Sul e Região Metropolitana de Porto Alegre"
-partners: "Projeto ObservaDR/COVID-19 (mais de 20 pesquisadores); PROPUR/UFRGS"
-role: "Construí e mantive o banco de dados espacial dos 497 municípios, conduzi as análises e produzi os mapas; autora principal do estudo metropolitano."
-data: ["Secretarias de saúde estadual e municipais", "Dados abertos Brasil.io", "IBGE (Censo 2010, REGIC 2018)", "RAIS (2018)", "Registro de estabelecimentos MAPA", "FEPAM"]
-tools: ["PostgreSQL/PostGIS", "SQL", "QGIS", "Python", "Excel", "Adobe Illustrator"]
+location: "Rio Grande do Sul"
+partners: "Projeto ObservaDR/COVID-19, PROPUR/UFRGS"
+role: "Banco de dados espacial, análises e mapas"
+tools: ["PostgreSQL/PostGIS", "QGIS", "Python", "Adobe Illustrator"]
 ---
 
 {{< lead >}}
 Quando a pandemia chegou, como acompanhar a dispersão da Covid-19 em um território tão grande quanto o Rio Grande do Sul, e explicá-la à população?
 {{< /lead >}}
-
-{{< facts >}}
 
 ## O desafio
 
@@ -74,3 +71,5 @@ O projeto mostrou que a resposta a uma pandemia depende do planejamento urbano: 
 {{< fig src="/img/projects/dispersion-of-covid-19/covid19_05.webp" alt="Mapa de empregos no abate de suínos e frigoríficos com casos confirmados de Covid-19 em maio de 2020" caption="Empregos no abate de suínos, frigoríficos e primeiros casos (maio de 2020)." >}}
 {{< fig src="/img/projects/dispersion-of-covid-19/covid19_06.webp" alt="Mapa de deslocamentos para serviços de saúde de alta complexidade, com linhas azuis convergindo para Porto Alegre e polos regionais, e hospitais com UTI" caption="Deslocamentos para saúde de alta complexidade (REGIC 2018) e hospitais com UTI." >}}
 {{< /figs >}}
+
+{{< facts >}}

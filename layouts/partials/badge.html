@@ -1,0 +1,4 @@
+{{/* Replaces the theme badge, so the category labels on cards and pages match the category filter. */}}
+{{ $linkTitle := . }}
+{{ if reflect.IsMap . }}{{ $linkTitle = .linkTitle }}{{ end }}
+<span class="cf-tag">{{ $linkTitle }}</span>

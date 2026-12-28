@@ -7,10 +7,9 @@ draft: false
 summary: "Como cidades médias como Santa Maria, Santa Cruz do Sul e Lajeado concentram funções de gestão pública e empresarial, e o que isso significa para as regiões que dependem delas."
 period: "2021–2025"
 location: "Santa Maria, Santa Cruz do Sul e Lajeado, RS"
-partners: "Grupo de pesquisa em desenvolvimento regional coordenado por Rogério Leandro Lima da Silveira"
-role: "Autora principal do capítulo sobre Santa Maria e coautora do capítulo sobre Santa Cruz do Sul e Lajeado: análise de dados secundários, trabalho de campo, entrevistas e mapas."
-data: ["IBGE (REGIC, Gestão do Território)", "RAIS", "IPEA", "COMEX STAT", "Trabalho de campo", "Entrevistas semiestruturadas"]
-tools: ["QGIS", "Excel", "Entrevistas", "Análise de redes e fluxos"]
+partners: "Grupo de pesquisa coordenado por Rogério Leandro Lima da Silveira"
+role: "Primeira autora de um capítulo e coautora de outro"
+tools: ["QGIS", "Excel"]
 links:
   - title: "E-book"
     url: "https://pedroejoaoeditores.com.br/produto/cidades-medias-gestao-territorial-e-desenvolvimento-regional/"
@@ -20,13 +19,13 @@ links:
 Qual o papel das cidades médias na organização de suas regiões, e como elas estruturam os fluxos de pessoas, capital e informação?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
 Fora das regiões metropolitanas, algumas cidades médias concentram escritórios regionais de órgãos estaduais, universidades, hospitais e filiais de empresas. Essas **funções de gestão** definem onde os serviços são prestados e para onde vão os investimentos, mas raramente são medidas de forma explícita no planejamento regional.
 
-{{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/photo_santa_maria.webp" alt="Santa Maria vista de longe: casas e prédios de apartamentos subindo em direção a uma longa serra coberta de mata, com telhados de galpões em primeiro plano" caption="Santa Maria, polo regional do centro do Rio Grande do Sul, em 2008." credit="Foto: Clube Trekking Santa Maria, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_de_Santa_Maria_(RS).jpg)" >}}
+{{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/photo_santa_maria.webp" pos="50% 35%" alt="Santa Maria vista de longe: casas e prédios de apartamentos subindo em direção a uma longa serra coberta de mata, com telhados de galpões em primeiro plano" caption="Santa Maria, polo regional do centro do Rio Grande do Sul, em 2008." credit="Foto: Clube Trekking Santa Maria, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_de_Santa_Maria_(RS).jpg)" >}}
 
 ## Abordagem
 
@@ -66,3 +65,5 @@ Entender quais cidades concentram funções de gestão ajuda a direcionar invest
 {{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/territorial-mgmt_01.webp" alt="Primeira página do capítulo 7, sobre a Região Funcional 8 e a cidade média de Santa Maria, de Carolina Rezende Faccin, Rogério Leandro Lima da Silveira, Margarete Panerai Araújo e Cheila Carine Seibert" caption="Capítulo 7: Santa Maria." >}}
 {{< fig src="/img/projects/territorial-management-role-of-medium-sized-cities/territorial-mgmt_02.webp" alt="Primeira página do capítulo 2, sobre centralidade e gestão territorial de Santa Cruz do Sul e Lajeado, de Rogério Leandro Lima da Silveira, Carolina Rezende Faccin, Carlos Stavizki Júnior, Brenda Eckel Machado e Cheila Carine Seibert" caption="Capítulo 2: Santa Cruz do Sul e Lajeado." >}}
 {{< /figs >}}
+
+{{< facts >}}

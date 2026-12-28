@@ -9,7 +9,6 @@ dataset:
   years: "Maps published up to October 2026"
   format: "GeoParquet, one file per process group and state; SIRGAS 2000"
   license: "CC BY 4.0"
-  access: "Open data on Zenodo (CC BY 4.0). The code (catalog collection, download, harmonization and checks) is open too."
   doi: "10.5281/zenodo.23417168"
   code: "https://github.com/carolinafaccin/sgb-susceptibility-br"
 ---

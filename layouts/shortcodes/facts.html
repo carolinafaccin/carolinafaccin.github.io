@@ -1,23 +1,16 @@
-{{/* Project "at a glance" box, filled from front matter:
-     period, role, location, partners, data, tools (string or list each),
-     followed by the main links as buttons: `links`, a list of {title, url} or {title, page} (a site page path). */}}
+{{/* Project info table, the last block of a project page, filled from front matter:
+     period, location, partners, role, tools (string or list each). Keep each value to one short line. */}}
 {{ $p := .Page.Params }}
-<dl class="cf-facts not-prose">
-  {{ range $key := slice "period" "location" "partners" "role" "data" "tools" }}
-    {{ with index $p $key }}
-      <div class="cf-facts-item{{ if in (slice "role" "data" "tools") $key }} cf-facts-item--wide{{ end }}">
-        <dt>{{ i18n (printf "facts_%s" $key) }}</dt>
-        <dd>{{ if reflect.IsSlice . }}{{ delimit . " · " }}{{ else }}{{ . | markdownify }}{{ end }}</dd>
-      </div>
+<div class="cf-facts not-prose">
+  <p class="cf-facts-title">{{ i18n "facts_title" }}</p>
+  <dl>
+    {{ range $key := slice "period" "location" "partners" "role" "tools" }}
+      {{ with index $p $key }}
+        <div class="cf-facts-item">
+          <dt>{{ i18n (printf "facts_%s" $key) }}</dt>
+          <dd>{{ if reflect.IsSlice . }}{{ delimit . ", " }}{{ else }}{{ . | markdownify }}{{ end }}</dd>
+        </div>
+      {{ end }}
     {{ end }}
-  {{ end }}
-</dl>
-{{ with $p.links }}
-<div class="cf-actions not-prose">
-  {{ range . }}
-    {{ $href := .url }}
-    {{ with .page }}{{ with site.GetPage . }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
-    <a class="cta-button" href="{{ $href }}">{{ .title }}</a>
-  {{ end }}
+  </dl>
 </div>
-{{ end }}

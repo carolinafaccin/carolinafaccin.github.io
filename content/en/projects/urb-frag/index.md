@@ -8,11 +8,10 @@ draft: false
 aliases: ["/projects/sociospatial-fragmentation/"]
 summary: "My PhD research: a composite index, built from environmental, social, housing and infrastructure indicators, that measures 50 years of sociospatial fragmentation in a medium-sized Brazilian city."
 period: "2021–2025"
-location: "Santa Cruz do Sul, Rio Grande do Sul, Brazil"
-partners: "PROPUR/UFRGS (PhD in Urban and Regional Planning)"
-role: "Independent doctoral research: research design, data collection and database, indicators and index, spatial analysis, interviews and writing."
-data: ["IBGE censuses", "Municipal databases", "MapBiomas", "Google Open Buildings", "OpenStreetMap", "FEPAM/RS", "DAER", "Public policy documents", "Semi-structured interviews"]
-tools: ["Python", "QGIS", "PostgreSQL/PostGIS", "Composite index", "Mixed methods"]
+location: "Santa Cruz do Sul, Brazil"
+partners: "PROPUR/UFRGS"
+role: "Author (doctoral research)"
+tools: ["Python", "QGIS", "PostgreSQL/PostGIS"]
 links:
   - title: "PhD thesis (PT)"
     url: "https://lume.ufrgs.br/handle/10183/294929"
@@ -26,7 +25,7 @@ links:
 How can sociospatial fragmentation be measured over five decades, and linked to the public policies and market dynamics that produced it?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
@@ -88,3 +87,5 @@ Produced by the open pipeline above.
 {{< fig src="/img/projects/urb-frag/growth_and_developments.webp" alt="Bar chart of urbanized area from 12.5 km² in 1985 to 35 km² in 2022, and step lines of the cumulative area of gated communities and social housing subdivisions, rising mostly between 1993 and 2013" caption="Urban growth and the two housing products that drove it." >}}
 
 {{< fig src="/img/projects/urb-frag/map_location.webp" alt="Two location maps: Santa Cruz do Sul highlighted in Rio Grande do Sul, and the urbanized area in the south of the municipality" caption="Location of Santa Cruz do Sul." >}}
+
+{{< facts >}}

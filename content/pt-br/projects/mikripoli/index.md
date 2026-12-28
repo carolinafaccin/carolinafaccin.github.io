@@ -8,11 +8,10 @@ draft: false
 aliases: ["/projects/small-cities-dynamics/"]
 summary: "Tipologias, meio século de mudanças na rede urbana e estudos comparativos de morfologia das cidades pequenas, que formam a maior parte da rede urbana gaúcha, mas costumam ficar de fora dos estudos urbanos."
 period: "2021–2024"
-location: "Região dos Vales, RS (estudos de caso: Sobradinho, Rio Pardo e Encantado)"
+location: "Região dos Vales, RS"
 partners: "Rede de pesquisa Mikripoli sobre cidades pequenas"
-role: "Integrante da rede: análise estatística e espacial, tipologias, estudos de caso comparativos, mapas e coautoria; também ensino e oficinas."
-data: ["IBGE REGIC (1966–2018)", "Censos IBGE (2010, 2022)", "DEE-RS", "RAIS e CAGED", "Imagens Landsat", "Google Earth", "OpenStreetMap", "Dados municipais", "Trabalho de campo"]
-tools: ["QGIS", "Análise estatística", "Construção de tipologias", "Análise morfológica"]
+role: "Coautora: análise de dados, estudos de caso e mapas"
+tools: ["QGIS"]
 links:
   - title: "Artigo (2024)"
     url: "https://online.unisc.br/seer/index.php/redes/article/view/19899"
@@ -26,13 +25,13 @@ links:
 Qual o papel das cidades pequenas na rede urbana regional, e quais são suas dinâmicas socioespaciais e morfológicas próprias?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
 As cidades pequenas são a maioria dos centros urbanos do Rio Grande do Sul, mas a pesquisa e os instrumentos de planejamento urbano são pensados para cidades grandes. Muitos pequenos municípios surgiram de sucessivas emancipações e têm pouca capacidade técnica. Como parte da rede de pesquisa **Mikripoli**, trabalhei para descrevê-las com dados, e não com suposições.
 
-{{< fig src="/img/projects/mikripoli/photo_rio_pardo.webp" alt="Uma rua de terra e um campo de grama diante de duas casas térreas, com a cidade de Rio Pardo, de construções baixas, espalhada sobre colinas suaves ao fundo" caption="Rio Pardo, uma das três cidades estudadas, em 2012." credit="Foto: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Pardo_-_vista_panorâmica_partindo_do_cemitério.jpg)" >}}
+{{< fig src="/img/projects/mikripoli/photo_rio_pardo.webp" pos="50% 75%" alt="Uma rua de terra e um campo de grama diante de duas casas térreas, com a cidade de Rio Pardo, de construções baixas, espalhada sobre colinas suaves ao fundo" caption="Rio Pardo, uma das três cidades estudadas, em 2012." credit="Foto: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Pardo_-_vista_panorâmica_partindo_do_cemitério.jpg)" >}}
 
 ## Abordagem
 
@@ -82,3 +81,5 @@ Os mapas censitários e de bairros são produzidos pelo pipeline aberto acima (l
 {{< fig src="/img/projects/mikripoli/map_tracts.webp" alt="Grade de nove mapas: setores censitários de Sobradinho, Rio Pardo e Encantado coloridos por moradores por setor, moradores por domicílio e renda média do responsável em 2010, com as rendas mais altas nos centros" caption="População, moradores por domicílio e renda por setor censitário (2010)." >}}
 
 {{< fig src="/img/projects/mikripoli/map_neighborhoods.webp" alt="Três mapas dos bairros urbanos de Sobradinho, Rio Pardo e Encantado, coloridos pelo número de moradores e identificados pelo nome, com as vias principais e os rios" caption="Bairros das três cidades estudadas." >}}
+
+{{< facts >}}

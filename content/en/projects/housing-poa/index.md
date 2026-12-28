@@ -9,11 +9,10 @@ draft: false
 aliases: ["/projects/housing-porto-alegre/"]
 summary: "A city-wide open dataset of gated communities in Porto Alegre, classified into nine built-form types, reveals how housing products for different social classes shape segregation in the metropolis."
 period: "2021–2024"
-location: "Porto Alegre, Rio Grande do Sul, Brazil"
-partners: "PROPUR/UFRGS; Observatório das Metrópoles (Porto Alegre core)"
-role: "Lead author: data collection and georeferencing, typology design, spatial and statistical analysis, maps and open dataset."
-data: ["Google Earth imagery (2022)", "IBGE Census 2010 (income by census tract)", "City of Porto Alegre (federal housing program sites)", "OpenStreetMap"]
-tools: ["QGIS", "Python", "Typology building", "Spatial statistics"]
+location: "Porto Alegre, Brazil"
+partners: "PROPUR/UFRGS, Observatório das Metrópoles"
+role: "First author"
+tools: ["QGIS", "Python"]
 links:
   - title: "Paper (2024)"
     url: "https://www.revistas.usp.br/posfau/article/view/226515"
@@ -27,7 +26,7 @@ links:
 Where are Porto Alegre's gated communities, what do they look like, and what does their distribution say about segregation in the city?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
@@ -100,3 +99,5 @@ Produced by the open pipeline above.
 {{< fig src="/img/projects/housing-poa/map_mcmv.webp" alt="Map of Porto Alegre with gated communities as orange dots along the radial roads and the south shore, federal housing program developments as dark red diamonds at the eastern and southern edges, and the main roads" caption="Gated communities, federal housing program (MCMV) developments and the main roads." >}}
 
 {{< fig src="/img/projects/housing-poa/map_case_studies.webp" alt="Two maps of gated-community footprints colored by type family: Tristeza and Camaquã, dominated by small house clusters, and Boa Vista and Jardim Europa, dominated by towers with amenities" caption="South zone (Tristeza and Camaquã) and center-east (Boa Vista and Jardim Europa)." >}}
+
+{{< facts >}}

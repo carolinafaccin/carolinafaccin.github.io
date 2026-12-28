@@ -7,11 +7,10 @@ categories:
 draft: false
 summary: "Four decades of satellite-based land-cover data show how tourism-driven growth on Rio Grande do Sul's North Coast expanded the urbanized area by 60% and advanced over dunes, wetlands and coastal vegetation."
 period: "2025–2026"
-location: "Osório, Tramandaí and Imbé, North Coast of Rio Grande do Sul, Brazil"
-partners: "Co-authors Juliana Lombard de Souza and Guilherme Kruger Dalcin"
-role: "Lead author: research design, data processing in Python, spatial analysis and maps."
-data: ["MapBiomas land use and land cover (1985–2023)", "IBGE demographic censuses (1991–2022)", "Google Open Buildings"]
-tools: ["Python (GeoPandas, Matplotlib)", "Land-cover change analysis", "Reproducible pipeline"]
+location: "North Coast of Rio Grande do Sul, Brazil"
+partners: "Juliana Lombard de Souza, Guilherme Kruger Dalcin"
+role: "First author"
+tools: ["Python"]
 links:
   - title: "Paper (2026)"
     url: "https://seer.ufrgs.br/index.php/paraonde/article/view/150243"
@@ -23,13 +22,13 @@ links:
 How is tourism-driven urbanization reshaping the North Coast of Rio Grande do Sul, and what is it doing to sensitive coastal ecosystems?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
 The North Coast is one of the fastest-growing parts of the state. Seasonal tourism, second homes and permanent migration have pushed cities into a near-continuous strip along the shoreline. The question was not just *how much* the cities grew, but *over what*: dunes, beach vegetation (restinga) and wetlands that protect the coast and are hard to recover once built over.
 
-{{< fig src="/img/projects/coastal/photo_tramandai_river.webp" alt="View from a high-rise down the Tramandaí River toward the sea, with Imbé on the left bank and Tramandaí on the right, low houses along both shores and a single tall apartment tower near the river mouth" caption="The Tramandaí River between Imbé (left) and Tramandaí (right), summer 2017." credit="Photo: Daniel Oliveira de Oliveira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_do_Rio_Tramandaí.jpg)" >}}
+{{< fig src="/img/projects/coastal/photo_tramandai_river.webp" pos="50% 35%" alt="View from a high-rise down the Tramandaí River toward the sea, with Imbé on the left bank and Tramandaí on the right, low houses along both shores and a single tall apartment tower near the river mouth" caption="The Tramandaí River between Imbé (left) and Tramandaí (right), summer 2017." credit="Photo: Daniel Oliveira de Oliveira, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_do_Rio_Tramandaí.jpg)" >}}
 
 ## Approach
 
@@ -96,3 +95,5 @@ Produced by the open pipeline above.
 Not part of the published paper. The same pipeline, in the [GitHub repository](https://github.com/carolinafaccin/coastal), asks the paper's question for the 279 municipalities facing the sea (MapBiomas Collection 10): the coastal urban area doubled from 1985 to 2023, and 424 km² of coastal ecosystems became urban land, 12% of the new urban area, mostly restinga.
 
 {{< fig src="/img/projects/coastal/national_map.webp" alt="Map of Brazil with the 279 municipalities facing the sea as circles sized by the coastal ecosystem area that became urban, largest in Macapá, Bertioga, Rio de Janeiro, São Francisco do Sul, Aquiraz and Luís Correia" caption="The whole coast: coastal ecosystem area that became urban, 1985–2023." >}}
+
+{{< facts >}}

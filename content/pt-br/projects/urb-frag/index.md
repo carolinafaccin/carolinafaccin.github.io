@@ -9,10 +9,9 @@ aliases: ["/projects/sociospatial-fragmentation/"]
 summary: "Minha pesquisa de doutorado: um índice composto, construído a partir de indicadores ambientais, sociais, habitacionais e de infraestrutura, que mede 50 anos de fragmentação socioespacial em uma cidade média brasileira."
 period: "2021–2025"
 location: "Santa Cruz do Sul, RS"
-partners: "PROPUR/UFRGS (Doutorado em Planejamento Urbano e Regional)"
-role: "Pesquisa de doutorado independente: desenho da pesquisa, coleta de dados e banco de dados, indicadores e índice, análise espacial, entrevistas e redação."
-data: ["Censos IBGE", "Bases da prefeitura", "MapBiomas", "Google Open Buildings", "OpenStreetMap", "FEPAM/RS", "DAER", "Documentos de políticas públicas", "Entrevistas semiestruturadas"]
-tools: ["Python", "QGIS", "PostgreSQL/PostGIS", "Índice composto", "Métodos mistos"]
+partners: "PROPUR/UFRGS"
+role: "Autora (pesquisa de doutorado)"
+tools: ["Python", "QGIS", "PostgreSQL/PostGIS"]
 links:
   - title: "Tese de doutorado"
     url: "https://lume.ufrgs.br/handle/10183/294929"
@@ -26,7 +25,7 @@ links:
 Como medir a fragmentação socioespacial ao longo de cinco décadas e relacioná-la às políticas públicas e às dinâmicas de mercado que a produziram?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
@@ -88,3 +87,5 @@ Produzidas pelo pipeline aberto acima (legendas internas em inglês).
 {{< fig src="/img/projects/urb-frag/growth_and_developments.webp" alt="Gráfico de barras da área urbanizada, de 12,5 km² em 1985 para 35 km² em 2022, e linhas em degrau da área acumulada de condomínios fechados e loteamentos populares, que crescem sobretudo entre 1993 e 2013" caption="Crescimento urbano e os dois produtos habitacionais que o impulsionaram." >}}
 
 {{< fig src="/img/projects/urb-frag/map_location.webp" alt="Dois mapas de localização: Santa Cruz do Sul destacada no Rio Grande do Sul, e a área urbanizada no sul do município" caption="Localização de Santa Cruz do Sul." >}}
+
+{{< facts >}}

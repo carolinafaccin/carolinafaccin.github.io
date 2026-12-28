@@ -6,18 +6,15 @@ categories:
 draft: false
 summary: "A long-term research program that used commuting flows and urban hierarchy data to identify functional urban areas around medium-sized cities in four regions of Rio Grande do Sul."
 period: "2016–2021"
-location: "Planning Regions 2, 7, 8 and 9, Rio Grande do Sul, Brazil"
-partners: "FAPERGS-funded research project (UFRGS, UNISC)"
-role: "From undergraduate research to PhD: data collection and organization, statistical and spatial analysis, maps, co-authoring articles and chapters, and co-editing an e-book."
-data: ["IBGE Census 2010 (commuting)", "IBGE REGIC 2018 (urban hierarchy)", "e-MEC and INEP (higher education)", "Bus station schedules", "Municipal data", "Fieldwork"]
-tools: ["QGIS", "Excel", "Adobe Illustrator", "Flow mapping", "Functional urban area delineation"]
+location: "Four planning regions of Rio Grande do Sul, Brazil"
+partners: "UFRGS, UNISC, FAPERGS (funding)"
+role: "Co-author: data analysis and maps"
+tools: ["QGIS", "Excel", "Adobe Illustrator"]
 ---
 
 {{< lead >}}
 Do regions in Rio Grande do Sul function around a single dominant city or around several centers, and what does that mean for regional development?
 {{< /lead >}}
-
-{{< facts >}}
 
 ## The challenge
 
@@ -76,3 +73,5 @@ Functional areas show where integrated planning, from public transport to health
 {{< /figs >}}
 
 {{< fig src="/img/projects/polycentrism-and-regional-development/polycentrism_01.webp" alt="Covers of the two books: a yellow-and-green cover titled Urbanização, cidades médias e dinâmicas urbanas e regionais, and a black cover with a white network graph titled Policentrismo, rede urbana e aglomerações urbanas no Rio Grande do Sul" caption="The two books produced by the project." >}}
+
+{{< facts >}}

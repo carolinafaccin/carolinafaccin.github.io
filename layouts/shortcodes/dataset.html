@@ -1,20 +1,23 @@
-{{/* Dataset box on a dataset page (content/<lang>/datasets/<slug>/), same look as the project facts box.
-     Reads the front matter map `dataset`: authors, coverage, years, format, license, access (markdown each)
+{{/* Dataset info table on a dataset page (content/<lang>/datasets/<slug>/), same look as the project one.
+     Reads the front matter map `dataset`: authors, coverage, years, format, license (markdown each)
      and doi. The links are buttons, from {{< dataset-links >}}. */}}
 {{ $d := .Page.Params.dataset }}
-<dl class="cf-facts not-prose">
-  {{ range $key := slice "authors" "coverage" "years" "format" "license" "access" }}
-    {{ with index $d $key }}
-      <div class="cf-facts-item{{ if in (slice "authors" "access") $key }} cf-facts-item--wide{{ end }}">
-        <dt>{{ i18n (printf "dataset_%s" $key) }}</dt>
-        <dd>{{ . | markdownify }}</dd>
+<div class="cf-facts not-prose">
+  <p class="cf-facts-title">{{ i18n "dataset_title" }}</p>
+  <dl>
+    {{ range $key := slice "authors" "coverage" "years" "format" "license" }}
+      {{ with index $d $key }}
+        <div class="cf-facts-item">
+          <dt>{{ i18n (printf "dataset_%s" $key) }}</dt>
+          <dd>{{ . | markdownify }}</dd>
+        </div>
+      {{ end }}
+    {{ end }}
+    {{ with $d.doi }}
+      <div class="cf-facts-item">
+        <dt>DOI</dt>
+        <dd><a class="underline" href="https://doi.org/{{ . }}">{{ . }}</a></dd>
       </div>
     {{ end }}
-  {{ end }}
-  {{ with $d.doi }}
-    <div class="cf-facts-item cf-facts-item--wide">
-      <dt>DOI</dt>
-      <dd><a href="https://doi.org/{{ . }}">{{ . }}</a></dd>
-    </div>
-  {{ end }}
-</dl>
+  </dl>
+</div>

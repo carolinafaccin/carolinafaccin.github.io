@@ -6,11 +6,10 @@ categories:
 draft: false
 summary: "Minha pesquisa de mestrado: mapeamento de empresas, empregos e exportações das cadeias do tabaco e da avicultura para mostrar como cadeias globais moldam a rede urbana de duas regiões vizinhas."
 period: "2019–2020"
-location: "Região dos Vales (Vale do Rio Pardo e Vale do Taquari), RS"
-partners: "PROPUR/UFRGS (Mestrado em Planejamento Urbano e Regional)"
-role: "Pesquisa de mestrado independente: coleta de dados, banco de dados, análise estatística e espacial, cartografia (mais de 30 mapas) e redação."
-data: ["CNPJ Receita Federal (2020)", "Registro de estabelecimentos MAPA (2020)", "RAIS e CAGED (2018)", "COMEX STAT (2018)", "IBGE (2010–2018)", "SES-RS (2020)"]
-tools: ["QGIS", "Excel", "Adobe Illustrator", "Mapas de fluxos", "Pesquisa documental"]
+location: "Região dos Vales, RS"
+partners: "PROPUR/UFRGS"
+role: "Autora (pesquisa de mestrado)"
+tools: ["QGIS", "Excel", "Adobe Illustrator"]
 links:
   - title: "Dissertação de mestrado"
     url: "https://lume.ufrgs.br/handle/10183/218462"
@@ -20,7 +19,7 @@ links:
 Como as decisões de localização de empresas multinacionais moldam a rede de cidades de uma região, e é possível enxergar isso nos dados?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
@@ -76,3 +75,5 @@ Os resultados mostram que políticas de desenvolvimento regional não podem trat
 {{< fig src="/img/projects/territorial-division-of-labor-and-urban-network/territorial-div_06.webp" alt="Mapas e gráficos de linhas dos empregos em abate de aves e fabricação de produtos de carne em municípios do Vale do Taquari, com admissões e desligamentos relativamente estáveis ao longo do ano" caption="Empregos no abate de aves e em produtos de carne." >}}
 {{< fig src="/img/projects/territorial-division-of-labor-and-urban-network/territorial-div_08.webp" alt="Mapa da Região dos Vales colorido pelo ano de emancipação, com uma árvore genealógica de linhas indicando de qual município cada novo município se originou" caption="Árvore genealógica das emancipações municipais na região." >}}
 {{< /figs >}}
+
+{{< facts >}}

@@ -8,10 +8,9 @@ draft: false
 summary: "Studios e apartamentos compactos vendidos como investimento, domicílios vazios e população em queda: um olhar reproduzível sobre a produção imobiliária de Porto Alegre de 2007 a 2024."
 period: "2024–2026"
 location: "Porto Alegre, RS"
-partners: "PROPUR/UFRGS; Nicole Leal de Almeida (autora principal); Heleniza Ávila Campos"
-role: "Coautora: organização dos dados, análise espacial e mapas; pipeline reproduzível que refaz as figuras do artigo a partir dos dados originais e do Censo."
-data: ["Censo do Mercado Imobiliário (2007–2018) e Panorama do Mercado Imobiliário (set. 2024), Sinduscon-RS", "Censos IBGE 2000, 2010 e 2022 e CNEFE (2010, 2022)", "Sites das incorporadoras (Melnick, Cyrela Goldsztein)", "Anúncios do ZAP Imóveis (out. 2026)"]
-tools: ["Python", "GeoPandas", "QGIS", "Dados censitários"]
+partners: "Nicole Leal de Almeida (primeira autora), Heleniza Ávila Campos, PROPUR/UFRGS"
+role: "Coautora: dados, análise espacial e mapas"
+tools: ["Python", "QGIS"]
 links:
   - title: "Artigo (2025)"
     url: "http://dx.doi.org/10.1590/2236-9996.2025-6469490-pt"
@@ -23,7 +22,7 @@ links:
 Para quem se constrói moradia em Porto Alegre, se a cidade continua ganhando domicílios enquanto perde moradores?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
@@ -80,3 +79,5 @@ Refeitas com os dados do artigo e do Censo.
 {{< fig src="/img/projects/financialization-br/a25_figura_2_nao_ocupados_crescimento.webp" alt="Dois mapas dos bairros de Porto Alegre: percentual de domicílios não ocupados em 2022, maior no Centro Histórico, Praia de Belas e Floresta, e crescimento dos domicílios particulares de 2010 a 2022, maior na Restinga, Lomba do Pinheiro e Mário Quintana, na periferia, com alguns bairros perdendo domicílios" caption="Domicílios não ocupados (2022) e crescimento dos domicílios (2010–2022) por bairro (Figura 2)." >}}
 
 {{< fig src="/img/projects/financialization-br/a25_figura_3_preco_studios.webp" alt="Dois mapas dos bairros de Porto Alegre: mediana do preço anunciado por metro quadrado dos apartamentos à venda, maior no centro-leste, e número de empreendimentos de studios e 1 dormitório da Melnick e da Cyrela Goldsztein de 2020 a 2024, todos num conjunto de bairros centrais e do centro-leste" caption="Preço do m² (out. 2026) e empreendimentos compactos da Melnick e da Cyrela Goldsztein, 2020–2024 (Figura 3)." >}}
+
+{{< facts >}}

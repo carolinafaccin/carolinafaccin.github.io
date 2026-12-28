@@ -1,0 +1,11 @@
+{{/* Main links of a project as buttons, after the lead. From the front matter `links`:
+     a list of {title, url} or {title, page} (a site page path). */}}
+{{ with .Page.Params.links }}
+<div class="cf-actions not-prose">
+  {{ range . }}
+    {{ $href := .url }}
+    {{ with .page }}{{ with site.GetPage . }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
+    <a class="cta-button" href="{{ $href }}">{{ .title }}</a>
+  {{ end }}
+</div>
+{{ end }}

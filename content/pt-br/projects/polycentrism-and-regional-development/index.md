@@ -6,18 +6,15 @@ categories:
 draft: false
 summary: "Um programa de pesquisa de longo prazo que usou deslocamentos pendulares e dados de hierarquia urbana para identificar áreas urbanas funcionais em torno de cidades médias em quatro regiões do Rio Grande do Sul."
 period: "2016–2021"
-location: "Regiões Funcionais 2, 7, 8 e 9, RS"
-partners: "Projeto de pesquisa com financiamento FAPERGS (UFRGS, UNISC)"
-role: "Da iniciação científica ao doutorado: coleta e organização de dados, análise estatística e espacial, mapas, coautoria de artigos e capítulos e organização de e-book."
-data: ["Censo IBGE 2010 (deslocamentos pendulares)", "IBGE REGIC 2018", "e-MEC e INEP", "Horários de rodoviárias", "Dados municipais", "Trabalho de campo"]
-tools: ["QGIS", "Excel", "Adobe Illustrator", "Mapas de fluxos", "Delimitação de áreas urbanas funcionais"]
+location: "Quatro regiões funcionais do RS"
+partners: "UFRGS, UNISC, FAPERGS (financiamento)"
+role: "Coautora: análise de dados e mapas"
+tools: ["QGIS", "Excel", "Adobe Illustrator"]
 ---
 
 {{< lead >}}
 As regiões do Rio Grande do Sul funcionam em torno de uma única cidade dominante ou de vários centros, e o que isso significa para o desenvolvimento regional?
 {{< /lead >}}
-
-{{< facts >}}
 
 ## O desafio
 
@@ -76,3 +73,5 @@ As áreas funcionais mostram onde o planejamento integrado, do transporte públi
 {{< /figs >}}
 
 {{< fig src="/img/projects/polycentrism-and-regional-development/polycentrism_01.webp" alt="Capas dos dois livros: uma capa amarela e verde intitulada Urbanização, cidades médias e dinâmicas urbanas e regionais, e uma capa preta com um grafo de rede branco intitulada Policentrismo, rede urbana e aglomerações urbanas no Rio Grande do Sul" caption="Os dois livros produzidos pelo projeto." >}}
+
+{{< facts >}}

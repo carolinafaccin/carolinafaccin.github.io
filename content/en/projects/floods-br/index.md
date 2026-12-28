@@ -8,11 +8,10 @@ draft: false
 aliases: ["/projects/floods-in-small-cities/", "/projects/floods-rs-2024/"]
 summary: "A rapid geospatial diagnosis, built by a volunteer research task force, of which buildings the May 2024 floods reached in small cities of the Rio Pardo and Taquari valleys, delivered to regional decision-makers."
 period: "2024"
-location: "Rio Pardo Valley, Taquari Valley and Porto Alegre, Rio Grande do Sul, Brazil"
-partners: "Volunteer task force of researchers; report delivered to public managers through COREDE Vale do Rio Pardo"
-role: "Co-author of the technical report and the paper; responsible for the geospatial analysis that identified the urban areas and buildings reached by the flood."
-data: ["IPH/UFRGS flood extent (6 May 2024)", "Google Open Buildings", "IBGE census tracts (2010, 2022) and addresses (CNEFE 2022)", "BrazilPop population points (2022)", "DAER-RS highways"]
-tools: ["QGIS", "Python", "Spatial overlay analysis", "Documentary analysis of planning instruments"]
+location: "Rio Pardo Valley, Taquari Valley and Porto Alegre, Brazil"
+partners: "Volunteer task force of researchers, COREDE Vale do Rio Pardo"
+role: "Co-author: geospatial analysis"
+tools: ["QGIS", "Python"]
 links:
   - title: "Paper (2025)"
     url: "https://www.rbgdr.net/revista/index.php/rbgdr/article/view/8020"
@@ -24,7 +23,7 @@ links:
 In the weeks after the 2024 floods, how could researchers provide small municipalities with a fast, reliable picture of what was hit?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
@@ -97,3 +96,5 @@ Not part of the published paper. The same pipeline, in the [GitHub repository](h
 Run on Porto Alegre with the same flood extent of 6 May 2024, it finds **139,349 people (10.4% of the city)** living at addresses the water reached, along with 244 health facilities and 194 schools. Farrapos, Humaitá and Navegantes were entirely inside the flood extent; Sarandi had the most people reached (26,991, half the neighborhood). In the valleys, the water reached the homes of 63,656 people, up to four in ten residents in Muçum and Cruzeiro do Sul.
 
 {{< fig src="/img/projects/floods-br/porto_alegre_map.webp" alt="Map of Porto Alegre with the flood extent of 6 May 2024 in peach along the Guaíba shore and the islands, census addresses reached in orange concentrated in Humaitá, Sarandi, Menino Deus and the Arquipélago, and health facilities and schools reached marked" caption="Porto Alegre: census addresses, health facilities and schools inside the flood extent." >}}
+
+{{< facts >}}

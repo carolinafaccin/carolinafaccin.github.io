@@ -8,11 +8,10 @@ draft: false
 aliases: ["/projects/small-cities-dynamics/"]
 summary: "Typologies, half a century of urban network change and comparative morphology studies of the small cities that make up most of Rio Grande do Sul's urban network, yet are often overlooked."
 period: "2021–2024"
-location: "Vales Region, Rio Grande do Sul, Brazil (case studies: Sobradinho, Rio Pardo and Encantado)"
+location: "Vales Region, Rio Grande do Sul, Brazil"
 partners: "Mikripoli research network on small cities"
-role: "Network member: statistical and spatial data analysis, typologies, comparative case studies, maps and co-authoring; also teaching and workshops."
-data: ["IBGE REGIC (1966–2018)", "IBGE censuses (2010, 2022)", "DEE-RS", "RAIS and CAGED", "Landsat imagery", "Google Earth", "OpenStreetMap", "Municipal data", "Fieldwork"]
-tools: ["QGIS", "Statistical analysis", "Typology building", "Morphological analysis"]
+role: "Co-author: data analysis, case studies and maps"
+tools: ["QGIS"]
 links:
   - title: "Paper (2024)"
     url: "https://online.unisc.br/seer/index.php/redes/article/view/19899"
@@ -26,13 +25,13 @@ links:
 What role do small cities play in the regional urban network, and what are their own sociospatial and morphological dynamics?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## The challenge
 
 Small cities are the majority of urban centers in Rio Grande do Sul, but urban research and planning tools are designed for large cities. Many small municipalities were created by successive emancipations and have little technical capacity. As part of the **Mikripoli** research network, I worked on describing them with data rather than assumptions.
 
-{{< fig src="/img/projects/mikripoli/photo_rio_pardo.webp" alt="A dirt street and grass field in front of two single-story houses, with the low-rise town of Rio Pardo spread over gentle hills behind them" caption="Rio Pardo, one of the three case-study towns, in 2012." credit="Photo: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Pardo_-_vista_panorâmica_partindo_do_cemitério.jpg)" >}}
+{{< fig src="/img/projects/mikripoli/photo_rio_pardo.webp" pos="50% 75%" alt="A dirt street and grass field in front of two single-story houses, with the low-rise town of Rio Pardo spread over gentle hills behind them" caption="Rio Pardo, one of the three case-study towns, in 2012." credit="Photo: Paulo rsmenezes, [CC BY-SA 3.0 BR](https://creativecommons.org/licenses/by-sa/3.0/br/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Pardo_-_vista_panorâmica_partindo_do_cemitério.jpg)" >}}
 
 ## Approach
 
@@ -82,3 +81,5 @@ The census and neighborhood maps are produced by the open pipeline above.
 {{< fig src="/img/projects/mikripoli/map_tracts.webp" alt="Grid of nine maps: census tracts of Sobradinho, Rio Pardo and Encantado colored by residents per tract, residents per dwelling and mean income of the household head in 2010, with the highest incomes in the town centers" caption="Population, household size and income by census tract (2010)." >}}
 
 {{< fig src="/img/projects/mikripoli/map_neighborhoods.webp" alt="Three maps of the urban neighborhoods of Sobradinho, Rio Pardo and Encantado, shaded by number of residents and labeled by name, with main roads and rivers" caption="Neighborhoods of the three case-study towns." >}}
+
+{{< facts >}}

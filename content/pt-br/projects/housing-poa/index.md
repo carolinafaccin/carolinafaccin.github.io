@@ -10,10 +10,9 @@ aliases: ["/projects/housing-porto-alegre/"]
 summary: "Uma base aberta com todos os condomínios fechados de Porto Alegre, classificados em nove tipologias de forma construída, revela como produtos imobiliários para diferentes classes sociais moldam a segregação na metrópole."
 period: "2021–2024"
 location: "Porto Alegre, RS"
-partners: "PROPUR/UFRGS; Observatório das Metrópoles (Núcleo Porto Alegre)"
-role: "Autora principal: levantamento e georreferenciamento, construção da tipologia, análise espacial e estatística, mapas e base de dados aberta."
-data: ["Imagens Google Earth (2022)", "Censo IBGE 2010 (renda por setor censitário)", "Prefeitura de Porto Alegre (empreendimentos do MCMV)", "OpenStreetMap"]
-tools: ["QGIS", "Python", "Construção de tipologias", "Estatística espacial"]
+partners: "PROPUR/UFRGS, Observatório das Metrópoles"
+role: "Primeira autora"
+tools: ["QGIS", "Python"]
 links:
   - title: "Artigo (2024)"
     url: "https://www.revistas.usp.br/posfau/article/view/226515"
@@ -27,7 +26,7 @@ links:
 Onde estão os condomínios fechados de Porto Alegre, como eles são e o que sua distribuição diz sobre a segregação na cidade?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
@@ -100,3 +99,5 @@ Produzidas pelo pipeline aberto acima (legendas internas em inglês).
 {{< fig src="/img/projects/housing-poa/map_mcmv.webp" alt="Mapa de Porto Alegre com os condomínios fechados como pontos laranja ao longo das radiais e da orla sul, os empreendimentos do Minha Casa Minha Vida como losangos ferrugem nas bordas leste e sul, e as vias principais" caption="Condomínios fechados, empreendimentos do MCMV e as vias principais." >}}
 
 {{< fig src="/img/projects/housing-poa/map_case_studies.webp" alt="Dois mapas com os polígonos dos condomínios coloridos por grupo de tipos: Tristeza e Camaquã, com predomínio de conjuntos de casas pequenos, e Boa Vista e Jardim Europa, com predomínio de torres com equipamentos" caption="Zona Sul (Tristeza e Camaquã) e Centro-Leste (Boa Vista e Jardim Europa)." >}}
+
+{{< facts >}}

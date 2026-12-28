@@ -7,11 +7,10 @@ categories:
 draft: false
 summary: "Depois das enchentes de 2023–2024, onde sete cidades devastadas do Vale do Taquari podem se reconstruir com segurança? Um modelo multicritério de aptidão que transformou mapas de risco em diretrizes de ocupação prioritária para o Governo do Estado."
 period: "2024–2025"
-location: "Vale do Taquari, RS: Arroio do Meio, Colinas, Cruzeiro do Sul, Encantado, Estrela, Muçum e Roca Sales"
-partners: "SEDUR/RS (Secretaria de Desenvolvimento Urbano e Metropolitano), Univates, prefeituras municipais"
-role: "Analista geoespacial da equipe de georreferenciamento: processamento de dados espaciais, modelagem multicritério de aptidão e produção de mapas para os relatórios municipais."
-data: ["MapBiomas (2022)", "Áreas urbanizadas IBGE (2019)", "Base cartográfica FEPAM/SEMA", "Modelo de terreno ANADEM", "Cicatrizes de movimentos de massa UFRGS (maio 2024)", "Dados hidráulicos IPH/UFRGS"]
-tools: ["QGIS", "Python", "Análise multicritério", "Álgebra de mapas raster (10 m)"]
+location: "Sete municípios do Vale do Taquari, RS"
+partners: "SEDUR/RS, Univates, prefeituras municipais"
+role: "Analista geoespacial"
+tools: ["QGIS", "Python"]
 links:
   - title: "Mapas interativos"
     url: "https://iede.rs.gov.br/portal/apps/experiencebuilder/experience/?id=1dea216a43a6431f8a221b08e54cc43f"
@@ -21,7 +20,7 @@ links:
 Como definir onde reconstruir depois de um desastre, de forma segura, rápida e com baixo custo?
 {{< /lead >}}
 
-{{< facts >}}
+{{< links >}}
 
 ## O desafio
 
@@ -116,3 +115,5 @@ Relatórios técnicos entregues à [SEDUR](https://www.sedur.rs.gov.br/cidades).
 {{< fig src="/img/projects/urban-suitability-index-post-disasters/urban-suitability_10.webp" alt="Mapa da área urbana de Roca Sales com a evolução urbana em 2004, 2014 e 2024 em amarelo, laranja e vermelho, zonas de alto risco e loteamentos numerados" caption="Roca Sales: evolução urbana 2004–2024 e novos loteamentos." >}}
 {{< fig src="/img/projects/urban-suitability-index-post-disasters/urban-suitability_11.webp" alt="Mapa coroplético dos setores censitários de Roca Sales em tons de azul com o percentual de domicílios abastecidos por poço, mais escuro no centro rural do município" caption="Roca Sales: domicílios abastecidos por poço (Censo 2022)." >}}
 {{< /figs >}}
+
+{{< facts >}}

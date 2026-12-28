@@ -6,18 +6,15 @@ categories:
 draft: false
 summary: "A PostGIS database and maps tracking how Covid-19 spread across Rio Grande do Sul's 497 municipalities, following commuting corridors, meatpacking plants and the urban network."
 period: "2020–2022"
-location: "Rio Grande do Sul and the Porto Alegre Metropolitan Region, Brazil"
-partners: "ObservaDR/COVID-19 project (more than 20 researchers); PROPUR/UFRGS"
-role: "Built and maintained the spatial database for the 497 municipalities, ran the analyses and produced the maps; lead author of the metropolitan study."
-data: ["State and municipal health secretariats", "Brasil.io open data", "IBGE (Census 2010, REGIC 2018)", "RAIS (2018)", "MAPA establishment registry", "FEPAM"]
-tools: ["PostgreSQL/PostGIS", "SQL", "QGIS", "Python", "Excel", "Adobe Illustrator"]
+location: "Rio Grande do Sul, Brazil"
+partners: "ObservaDR/COVID-19 project, PROPUR/UFRGS"
+role: "Spatial database, analysis and maps"
+tools: ["PostgreSQL/PostGIS", "QGIS", "Python", "Adobe Illustrator"]
 ---
 
 {{< lead >}}
 When the pandemic arrived, how could we track the spread of Covid-19 across a territory as large as Rio Grande do Sul, and explain it to the public?
 {{< /lead >}}
-
-{{< facts >}}
 
 ## The challenge
 
@@ -74,3 +71,5 @@ The project showed that pandemic response depends on urban planning: mobility, r
 {{< fig src="/img/projects/dispersion-of-covid-19/covid19_05.webp" alt="Map of pork slaughter employment and meatpacking plants with confirmed Covid-19 cases in May 2020" caption="Pork slaughter jobs, plants and early cases (May 2020)." >}}
 {{< fig src="/img/projects/dispersion-of-covid-19/covid19_06.webp" alt="Map of patient travel for high-complexity health care, with blue lines converging on Porto Alegre and regional hubs, and hospitals with intensive care units" caption="Travel for high-complexity health care (REGIC 2018) and ICU hospitals." >}}
 {{< /figs >}}
+
+{{< facts >}}
