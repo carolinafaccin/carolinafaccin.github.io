@@ -90,8 +90,11 @@ site com `hugo --minify` e publica no GitHub Pages. Não há passo manual.
 ## Licença
 
 O código do site (`layouts/`, `assets/`, `scripts/`, `config/`, `i18n/`) está sob a
-[GPL-3.0](LICENSE). O controle deslizante de antes e depois (`before-after`) foi adaptado
-de [possantti.net](https://github.com/iporepos/possantti), de Iporã Possantti, também GPL-3.0.
+[GPL-3.0](LICENSE). O controle deslizante de antes e depois (`before-after`) e o mapa
+interativo das cartas do SGB (`sgb-map`) foram adaptados de
+[possantti.net](https://github.com/iporepos/possantti), de Iporã Possantti, também GPL-3.0.
+Os limites municipais do mapa (`assets/data/sgb-map.json`) são do IBGE (2024), simplificados
+pelo [geobr](https://github.com/ipea/geobr), do IPEA.
 
 A licença não cobre textos, figuras, fotos e relatórios (`content/`, `static/`): os créditos
 e licenças de fotos de terceiros estão nas legendas, e a licença de cada base de dados, na

@@ -23,4 +23,8 @@ The municipal susceptibility maps for landslides, mass flows and floods publishe
 {{< fig src="/img/datasets/sgb-susceptibility/encantado_example.webp" alt="Two maps of Encantado, RS: landslide susceptibility in three shades of rust covering the hillsides, 28% of the area high; flood susceptibility in three shades of blue along the Taquari River and its tributaries, 8% of the area high" caption="Example: Encantado, RS." >}}
 {{< /figs >}}
 
+## Does my municipality have a map?
+
+{{< sgb-map alt="Map of Brazil with the municipalities that have a susceptibility map: 839 in the dataset, concentrated in the Southeast, the South and along the coast, and 21 left out of it. The search above the map gives the same information by municipality." caption="SGB catalog consulted on October 13, 2026. Municipal boundaries: IBGE (2024), simplified by geobr (IPEA). Map adapted from code by [Iporã Possantti](https://github.com/iporepos/possantti)." >}}
+
 {{< dataset >}}

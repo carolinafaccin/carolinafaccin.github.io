@@ -23,4 +23,8 @@ As cartas municipais de suscetibilidade a movimentos gravitacionais de massa e i
 {{< fig src="/img/datasets/sgb-susceptibility/exemplo_encantado.webp" alt="Dois mapas de Encantado, RS: suscetibilidade a movimento de massa em três tons de ferrugem cobrindo as encostas, com 28% da área em classe alta; suscetibilidade a inundação em três tons de azul ao longo do rio Taquari e afluentes, com 8% da área em classe alta" caption="Exemplo: Encantado, RS." >}}
 {{< /figs >}}
 
+## Meu município tem carta?
+
+{{< sgb-map alt="Mapa do Brasil com os municípios que têm carta de suscetibilidade: 839 na base, concentrados no Sudeste, no Sul e no litoral, e 21 que ficaram fora dela. A busca acima do mapa dá as mesmas informações por município." caption="Catálogo do SGB consultado em 13 de outubro de 2026. Limites municipais: IBGE (2024), simplificados pelo geobr (IPEA). Mapa adaptado do código de [Iporã Possantti](https://github.com/iporepos/possantti)." >}}
+
 {{< dataset >}}

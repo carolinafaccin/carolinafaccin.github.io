@@ -1,0 +1,45 @@
+{{/* Map of the municipalities with a susceptibility map of the SGB, with a search by municipality.
+     Drawing adapted from the `datamap` of possantti.net by Iporã Possantti (github.com/iporepos/possantti),
+     GPL-3.0; changed in 2026. Script: assets/js/sgb-map.js, loaded by partials/extend-head-uncached.html
+     on pages that use it. Data: assets/data/sgb-map.json (scripts/figures/sgb_map.py). Texts: i18n/*.yaml.
+
+       {{< sgb-map alt="..." caption="..." >}} */}}
+{{- $data := resources.Get "data/sgb-map.json" | resources.Fingerprint -}}
+{{- $text := dict -}}
+{{- range slice "hint" "failed" "nothing" "inside" "outside" "none" "noneOrOut" "with" "without" "statusIn" "statusOut" "statusNone" "year" "scale" "processes" "link" "inundacao" "enxurrada" "movimento_massa" "corrida_massa" "bacias" -}}
+  {{- $text = merge $text (dict . (i18n (printf "sgb_map_%s" .))) -}}
+{{- end -}}
+{{- $text = merge $text (dict "years" (split (i18n "sgb_map_years") "|")) }}
+<figure class="cf-fig cf-map not-prose" data-src="{{ $data.RelPermalink }}" data-text="{{ $text | jsonify }}">
+  <div class="cf-map-bar">
+    <div class="cf-map-search">
+      <label for="cf-map-search">{{ i18n "sgb_map_search" }}</label>
+      <input id="cf-map-search" type="text" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="cf-map-list" autocomplete="off" spellcheck="false" placeholder="{{ i18n "sgb_map_placeholder" }}" disabled>
+      <ul id="cf-map-list" role="listbox" aria-label="{{ i18n "sgb_map_search" }}" hidden></ul>
+    </div>
+    <div>
+      <label for="cf-map-view">{{ i18n "sgb_map_view" }}</label>
+      <select id="cf-map-view" autocomplete="off" disabled>
+        <option value="all" selected>{{ i18n "sgb_map_view_all" }}</option>
+        <option value="year">{{ i18n "sgb_map_view_year" }}</option>
+        <optgroup label="{{ i18n "sgb_map_view_process" }}">
+          {{- range slice "inundacao" "enxurrada" "movimento_massa" "corrida_massa" "bacias" }}
+          <option value="{{ . }}">{{ i18n (printf "sgb_map_%s" .) | strings.FirstUpper }}</option>
+          {{- end }}
+        </optgroup>
+      </select>
+    </div>
+  </div>
+  <ul class="cf-legend"></ul>
+  <div class="cf-map-stage">
+    <canvas role="img" aria-label="{{ .Get "alt" }}"></canvas>
+    <div class="cf-map-zoom">
+      <button type="button" data-zoom="in" aria-label="{{ i18n "sgb_map_zoom_in" }}" title="{{ i18n "sgb_map_zoom_in" }}" disabled>+</button>
+      <button type="button" data-zoom="out" aria-label="{{ i18n "sgb_map_zoom_out" }}" title="{{ i18n "sgb_map_zoom_out" }}" disabled>−</button>
+      <button type="button" data-zoom="reset" aria-label="{{ i18n "sgb_map_zoom_reset" }}" title="{{ i18n "sgb_map_zoom_reset" }}" disabled>⤢</button>
+    </div>
+    <div class="cf-map-tip" aria-hidden="true" hidden></div>
+  </div>
+  <div class="cf-map-panel" aria-live="polite"><p class="cf-map-hint">{{ i18n "sgb_map_loading" }}</p></div>
+  {{ with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
