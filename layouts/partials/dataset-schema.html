@@ -1,0 +1,34 @@
+{{/* Dataset pages (front matter `dataset`): schema.org Dataset instead of the theme's Article, so search
+     engines (Google Dataset Search) read authors, license, DOI and coverage. */}}
+{{- $d := .Params.dataset -}}
+{{- $a := site.Params.author -}}
+{{- $me := printf "%s#person" ("" | absURL) -}}
+{{- $creators := slice -}}
+{{- range split (replaceRE `\s*\(\d{4}\)\s*$` "" $d.authors) ";" -}}
+  {{- if in . "**" -}}
+    {{- $creators = $creators | append (dict "@type" "Person" "@id" $me "name" $a.name "url" ("" | absURL)) -}}
+  {{- else -}}
+    {{- $creators = $creators | append (dict "@type" "Person" "name" (strings.TrimSpace .)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $s := dict
+  "@context" "https://schema.org"
+  "@type" "Dataset"
+  "name" .Title
+  "description" (.Summary | plainify | htmlUnescape)
+  "url" .Permalink
+  "inLanguage" site.Language.Locale
+  "creator" $creators
+  "spatialCoverage" (dict "@type" "Place" "name" $d.coverage)
+  "isAccessibleForFree" true
+-}}
+{{- with $d.doi }}{{ $doi := printf "https://doi.org/%s" . }}{{ $s = merge $s (dict "identifier" $doi "sameAs" $doi) }}{{ end -}}
+{{- with findRE `\d{4}` $d.authors 1 }}{{ $s = merge $s (dict "datePublished" (index . 0)) }}{{ end -}}
+{{- if eq $d.license "CC BY 4.0" }}{{ $s = merge $s (dict "license" "https://creativecommons.org/licenses/by/4.0/") }}{{ else }}{{ with $d.license }}{{ $s = merge $s (dict "license" .) }}{{ end }}{{ end -}}
+{{/* "1970–2022" or "2010, 2022"; free text (such as "Maps published up to…") is left out */}}
+{{- if findRE `^\d{4}–\d{4}$` $d.years -}}
+  {{- $s = merge $s (dict "temporalCoverage" (replace $d.years "–" "/")) -}}
+{{- else if findRE `^\d{4}(, \d{4})*$` $d.years -}}
+  {{- $s = merge $s (dict "temporalCoverage" (split $d.years ", ")) -}}
+{{- end -}}
+<script type="application/ld+json">{{ $s | jsonify | safeJS }}</script>

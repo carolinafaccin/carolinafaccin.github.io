@@ -1,7 +1,10 @@
 {{/* Standard project figure: image + caption. Click to zoom (theme medium-zoom).
-     credit (optional, markdown): author and license of a third-party photo, shown under the caption. */}}
+     credit (optional, markdown): author and license of a third-party photo, shown under the caption.
+     width and height come from the file in static/, so the page does not jump while images load. */}}
+{{- $src := .Get "src" -}}
+{{- $file := path.Join "static" $src }}
 <figure class="cf-fig">
-  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async">
+  <img src="{{ $src | relURL }}" alt="{{ .Get "alt" }}"{{ if fileExists $file }}{{ with images.Config $file }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}{{ end }} loading="lazy" decoding="async">
   {{ if or (.Get "caption") (.Get "credit") }}<figcaption>
     {{- with .Get "caption" }}{{ . | markdownify }}{{ end -}}
     {{- with .Get "credit" }} <span class="cf-fig__credit">{{ . | markdownify }}</span>{{ end -}}

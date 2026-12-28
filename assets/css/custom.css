@@ -154,6 +154,7 @@ h1, h2, h3, h4, h5, h6 {
   color: rgb(var(--color-neutral-500));
   margin-bottom: 0.75rem;
 }
+.dark .cf-flow-title { color: rgb(var(--color-neutral-400)); }
 .cf-flow-steps {
   counter-reset: cf-step;
   list-style: none;
@@ -256,3 +257,10 @@ h1, h2, h3, h4, h5, h6 {
 .cf-fig__credit a { color: inherit; }
 .dark .cf-fig img { border-color: rgb(var(--color-neutral-600)); }
 .dark .cf-fig figcaption { color: rgb(var(--color-neutral-300)); }
+
+/* Tables in running text: tighter on phones, so the columns fit without scrolling sideways */
+@media (max-width: 480px) {
+  .prose table { font-size: 0.8125rem; }
+  .prose table th { font-size: 0.6875rem; letter-spacing: -0.02em; }
+  .prose table :is(th, td) { padding-inline: 0.3rem; }
+}
