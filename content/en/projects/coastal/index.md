@@ -79,7 +79,17 @@ Produced by the open pipeline above.
 
 {{< fig src="/img/projects/coastal/landcover_change.webp" alt="Three stacked area charts of land cover by group from 1985 to 2023 for Osório, Tramandaí and Imbé, with the urban class growing at the top while beach and dune, restinga and wetland shrink" caption="Land cover by group, 1985–2023." >}}
 
-{{< fig src="/img/projects/coastal/map_landcover.webp" alt="Land-cover maps of Osório, Tramandaí and Imbé in 1985 and 2023, with urban area in orange along the coast, forestry plantations in dark rust spreading inland and a beach and dune strip in yellow in the south" caption="Land cover in 1985 and 2023." >}}
+{{< before-after before="/img/projects/coastal/landcover_1985.webp" after="/img/projects/coastal/landcover_2023.webp" before_label="1985" after_label="2023" before_alt="Land cover in 1985: urban area along the coast and in Osório, a wide beach and dune strip in the south, and few forestry plantations" after_alt="Land cover in 2023: urban area in orange fills the coast and spreads around Osório, forestry plantations in dark rust advance inland, and the beach and dune strip is narrower" caption="Land cover in 1985 and 2023: drag the line to compare." credit="Source: MapBiomas land use and land cover 1985–2023; own calculations." >}}
+#D94701 | Urban
+#7E2704 | Forestry
+#FFD348 | Beach and dune
+#92A87E | Restinga
+#CCD5C2 | Wetland and grassland
+#5C704C | Forest
+#FFD5C2 | Pasture, crops and mosaic
+#9C9A8C | Other non-vegetated
+#DAD2CC | Water
+{{< /before-after >}}
 
 ## Beyond the paper: the whole Brazilian coast
 

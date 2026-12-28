@@ -86,3 +86,13 @@ No *front matter*, use `categories` (alimenta o filtro de categorias) e
 Automático: qualquer `push` na branch `main` dispara o workflow
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), que compila o
 site com `hugo --minify` e publica no GitHub Pages. Não há passo manual.
+
+## Licença
+
+O código do site (`layouts/`, `assets/`, `scripts/`, `config/`, `i18n/`) está sob a
+[GPL-3.0](LICENSE). O controle deslizante de antes e depois (`before-after`) foi adaptado
+de [possantti.net](https://github.com/iporepos/possantti), de Iporã Possantti, também GPL-3.0.
+
+A licença não cobre textos, figuras, fotos e relatórios (`content/`, `static/`): os créditos
+e licenças de fotos de terceiros estão nas legendas, e a licença de cada base de dados, na
+página dela. O tema Blowfish (`themes/`) tem licença própria (MIT).

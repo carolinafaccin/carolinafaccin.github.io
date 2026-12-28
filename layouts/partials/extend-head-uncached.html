@@ -1,0 +1,5 @@
+{{/* Scripts only for the pages that use them */}}
+{{ if .HasShortcode "before-after" }}
+  {{ $js := resources.Get "js/before-after.js" | resources.Minify | resources.Fingerprint "sha512" }}
+  <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{ end }}

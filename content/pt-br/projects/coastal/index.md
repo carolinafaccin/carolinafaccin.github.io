@@ -79,7 +79,17 @@ Produzidas pelo pipeline aberto acima (legendas internas em inglês).
 
 {{< fig src="/img/projects/coastal/landcover_change.webp" alt="Três gráficos de área empilhada da cobertura do solo por grupo de 1985 a 2023 em Osório, Tramandaí e Imbé, com a classe urbana crescendo no topo enquanto praia e duna, restinga e banhado diminuem" caption="Cobertura do solo por grupo, 1985–2023." >}}
 
-{{< fig src="/img/projects/coastal/map_landcover.webp" alt="Mapas de cobertura do solo de Osório, Tramandaí e Imbé em 1985 e 2023, com área urbana em laranja ao longo da costa, silvicultura em ferrugem avançando para o interior e uma faixa de praia e duna em amarelo no sul" caption="Cobertura do solo em 1985 e 2023." >}}
+{{< before-after before="/img/projects/coastal/landcover_1985.webp" after="/img/projects/coastal/landcover_2023.webp" before_label="1985" after_label="2023" before_alt="Cobertura do solo em 1985: área urbana ao longo da costa e em Osório, uma faixa larga de praia e duna no sul e pouca silvicultura" after_alt="Cobertura do solo em 2023: a área urbana, em laranja, ocupa a costa e se espalha ao redor de Osório, a silvicultura, em ferrugem, avança para o interior, e a faixa de praia e duna é mais estreita" caption="Cobertura do solo em 1985 e 2023: arraste a linha para comparar." credit="Fonte: MapBiomas, uso e cobertura da terra 1985–2023; cálculos próprios." >}}
+#D94701 | Urbano
+#7E2704 | Silvicultura
+#FFD348 | Praia e duna
+#92A87E | Restinga
+#CCD5C2 | Banhado e campo
+#5C704C | Floresta
+#FFD5C2 | Pastagem, lavoura e mosaico
+#9C9A8C | Outros sem vegetação
+#DAD2CC | Água
+{{< /before-after >}}
 
 ## Além do artigo: a costa brasileira inteira
 

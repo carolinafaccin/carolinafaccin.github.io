@@ -1,0 +1,29 @@
+{{/* Slider that compares two images of the same place and frame, with an optional color legend.
+     Adapted from possantti.net by Iporã Possantti (github.com/iporepos/possantti), GPL-3.0; changed in 2026.
+     Script: assets/js/before-after.js, loaded by partials/extend-head-uncached.html on pages that use it.
+
+       {{< before-after before="/img/a.webp" after="/img/b.webp" before_label="1985" after_label="2023"
+           before_alt="..." after_alt="..." caption="..." credit="..." >}}
+       #D94701 | Urban
+       {{< /before-after >}}
+
+     One legend line per class: color | name. The images must have the same size. */}}
+{{- $b := .Get "before" -}}{{- $a := .Get "after" -}}
+{{- $bl := .Get "before_label" -}}{{- $al := .Get "after_label" -}}
+{{- $size := images.Config (path.Join "static" $b) }}
+<figure class="cf-fig cf-ba">
+  <div class="cf-ba-stage" tabindex="0" role="slider" aria-label="{{ i18n "before_after_label" }}: {{ $bl }}, {{ $al }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-before="{{ $bl }}" data-after="{{ $al }}">
+    <img class="nozoom" src="{{ $a | relURL }}" alt="{{ .Get "after_alt" }}" width="{{ $size.Width }}" height="{{ $size.Height }}" loading="lazy" decoding="async" draggable="false">
+    <img class="nozoom cf-ba-before" src="{{ $b | relURL }}" alt="{{ .Get "before_alt" }}" width="{{ $size.Width }}" height="{{ $size.Height }}" loading="lazy" decoding="async" draggable="false">
+    <span class="cf-ba-tag" aria-hidden="true">{{ $bl }}</span>
+    <span class="cf-ba-tag cf-ba-tag--after" aria-hidden="true">{{ $al }}</span>
+    <span class="cf-ba-handle" aria-hidden="true"></span>
+  </div>
+  {{ with strings.TrimSpace .Inner }}<ul class="cf-legend not-prose">
+    {{ range split . "\n" }}{{ with strings.TrimSpace . }}{{ $f := split . "|" }}<li><svg viewBox="0 0 1 1" aria-hidden="true"><rect width="1" height="1" fill="{{ strings.TrimSpace (index $f 0) }}"/></svg>{{ strings.TrimSpace (index $f 1) }}</li>
+    {{ end }}{{ end }}</ul>{{ end }}
+  <figcaption>
+    {{- with .Get "caption" }}{{ . | markdownify }}{{ end -}}
+    {{- with .Get "credit" }} <span class="cf-fig__credit">{{ . | markdownify }}</span>{{ end -}}
+  </figcaption>
+</figure>
