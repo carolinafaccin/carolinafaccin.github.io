@@ -54,16 +54,17 @@ h1, h2, h3, h4, h5, h6 { font-weight: 600; }
   color: rgb(var(--color-neutral-900));
 }
 
-/* Info table at the end of project ({{< facts >}}) and dataset ({{< dataset >}}) pages: one row per item */
+/* Info table at the end of project ({{< facts >}}) and dataset ({{< dataset >}}) pages: one row per item,
+   all in the size of the figure captions (.cf-fig figcaption) */
 .cf-facts {
   margin: 2.5rem 0 2rem;
   border: 1px solid rgb(var(--color-neutral-200));
   border-radius: 0.375rem;
+  font-size: 0.75rem;
   line-height: 1.45;
 }
 .cf-facts-title {
   padding: 0.6rem 1rem;
-  font-size: 0.95rem;
   font-weight: 600;
   color: rgb(var(--color-neutral-900));
 }
