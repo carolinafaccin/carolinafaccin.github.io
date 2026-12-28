@@ -78,7 +78,7 @@
       if (pick) { g.strokeStyle = halo; g.lineWidth = px(5); g.stroke(pick.p); g.strokeStyle = ink; g.lineWidth = px(2.4); g.stroke(pick.p); }
       g.setTransform(d, 0, 0, d, 0, 0);
       g.textAlign = "center"; g.textBaseline = "middle"; g.strokeStyle = halo; g.fillStyle = ink; g.lineWidth = 3;
-      const used = [[0, H - 36, 20 + W * 0.25, H], [W - 40, 0, W, 124]], font = css("--map-font");
+      const used = [[0, H - 36, 20 + W * 0.25, H], [W - 40, 0, W, 124]], font = getComputedStyle(root).fontFamily;
       const tag = (t, X, Y, must) => { const w = g.measureText(t).width / 2 + 4, r = [X - w, Y - 9, X + w, Y + 9];
         if (X < 0 || Y < 0 || X > W || Y > H || (!must && used.some(u => r[0] < u[2] && r[2] > u[0] && r[1] < u[3] && r[3] > u[1]))) return;
         used.push(r); g.strokeText(t, X, Y); g.fillText(t, X, Y); };
