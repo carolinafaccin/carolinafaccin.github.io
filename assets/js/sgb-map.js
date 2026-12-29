@@ -85,13 +85,13 @@
       g.font = `600 12px ${font}`;
       if (pick) { const b = pick.v, small = (b[3] - b[1]) * k < 40; tag(pick.q.n, (b[0] + b[2]) / 2 * k + x, small ? b[1] * k + y - 12 : (b[1] + b[3]) / 2 * k + y, true); }
       if (z < 4) labels.forEach(([u, a, b]) => tag(u, a * k + x, b * k + y));
-      else { g.font = `11px ${font}`;
+      else { g.font = `12px ${font}`;
         for (const [n, a, b, w, c] of named) { if (w * k < 46 || used.length > 62) break; if (c !== pick && g.measureText(n).width < w * k) tag(n, a * k + x, b * k + y); } }
       // scale bar
       const room = Math.min(120, W * 0.25) / k, e = 10 ** Math.floor(Math.log10(room)), len = [5, 2, 1].map(m => m * e).find(v => v <= room), sw = len * k;
       const rule = () => { g.beginPath(); g.moveTo(12, H - 17); g.lineTo(12, H - 12); g.lineTo(12 + sw, H - 12); g.lineTo(12 + sw, H - 17); g.stroke(); };
       g.lineWidth = 4; rule(); g.strokeStyle = ink; g.lineWidth = 1.5; rule();
-      g.font = `11px ${font}`; g.strokeStyle = halo; g.lineWidth = 3; g.textAlign = "left"; g.strokeText(`${num(len)} km`, 12, H - 26); g.fillText(`${num(len)} km`, 12, H - 26);
+      g.font = `12px ${font}`; g.strokeStyle = halo; g.lineWidth = 3; g.textAlign = "left"; g.strokeText(`${num(len)} km`, 12, H - 26); g.fillText(`${num(len)} km`, 12, H - 26);
     };
     const draw = () => { raf ||= requestAnimationFrame(() => { raf = 0; if (W) paint(); }); };
     const zoomOut = $("[data-zoom=out]"), reset = $("[data-zoom=reset]"), zoomIn = $("[data-zoom=in]");
